@@ -16,7 +16,7 @@ import {
   sectorIdOfSection,
   type SectionKey,
 } from "@/lib/sectors";
-import { Select, type SelectProps } from "antd";
+import { ConfigProvider, Pagination, Select, type SelectProps } from "antd";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { AnimatePresence, motion, type Variants } from "motion/react";
 import { useLocale, useTranslations } from "next-intl";
@@ -26,7 +26,7 @@ import { useMemo, useState } from "react";
 import Breadcrumbs from "../ui/Breadcrumbs";
 import MainButton from "../ui/MainButton";
 
-const PAGE_SIZE = 14;
+const PAGE_SIZE = 12;
 
 // sector/location/year/status hold the English string; section holds its key
 type Filters = Partial<Record<FilterKey, string>> & { section?: SectionKey };
@@ -158,6 +158,11 @@ export default function ProjectContent() {
   function resetFilters() {
     setFilters({});
     setPage(1);
+  }
+
+  function changePage(next: number) {
+    setPage(next);
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   const selectClassName =
@@ -292,6 +297,18 @@ export default function ProjectContent() {
             </motion.div>
           )}
         </AnimatePresence>
+        {filtered.length > PAGE_SIZE && (
+          <ConfigProvider direction={locale === "ar" ? "rtl" : "ltr"}>
+            <Pagination
+              className="justify-center"
+              current={page}
+              pageSize={PAGE_SIZE}
+              total={filtered.length}
+              onChange={changePage}
+              showSizeChanger={false}
+            />
+          </ConfigProvider>
+        )}
       </div>
     </section>
   );
