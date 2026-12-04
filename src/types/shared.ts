@@ -25,6 +25,11 @@ export const LOCATIONS = {
   heliopolis: { en: "Heliopolis, Cairo", ar: "مصر الجديدة، القاهرة" },
   nasrCity: { en: "Nasr City - Cairo", ar: "مدينة نصر - القاهرة" },
   shorouk: { en: "Al Shorouk - Cairo", ar: "حي الشروق - القاهرة" },
+  obour: { en: "5th District, Obour City", ar: "الحي الخامس - مدينة العبور" },
+  obour6: { en: "6th District, Obour City", ar: "الحي السادس - مدينة العبور" },
+  obour3: { en: "3rd District, Obour City", ar: "الحي الثالث - مدينة العبور" },
+  newNozha: { en: "New Nozha, Cairo", ar: "النزهة الجديدة - القاهرة" },
+  maamoura: { en: "Maamoura Compound, Alexandria", ar: "كمباوند المعمورة - الإسكندرية" },
 } satisfies Record<string, Localized>;
 
 export const STATUS = {

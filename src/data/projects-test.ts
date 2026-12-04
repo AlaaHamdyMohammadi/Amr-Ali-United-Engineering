@@ -74,6 +74,14 @@ const LOCATIONS = {
   heliopolis: { en: "Heliopolis, Cairo", ar: "مصر الجديدة، القاهرة" },
   nasrCity: { en: "Nasr City - Cairo", ar: "مدينة نصر - القاهرة" },
   shorouk: { en: "Al Shorouk - Cairo", ar: "حي الشروق - القاهرة" },
+  obour: { en: "5th District, Obour City", ar: "الحي الخامس - مدينة العبور" },
+  obour6: { en: "6th District, Obour City", ar: "الحي السادس - مدينة العبور" },
+  obour3: { en: "3rd District, Obour City", ar: "الحي الثالث - مدينة العبور" },
+  newNozha: { en: "New Nozha, Cairo", ar: "النزهة الجديدة - القاهرة" },
+  maamoura: {
+    en: "Maamoura Compound, Alexandria",
+    ar: "كمباوند المعمورة - الإسكندرية",
+  },
 } satisfies Record<string, Localized>;
 
 const STATUS = {
@@ -369,6 +377,7 @@ export const projects: ProjectItem[] = [
     id: "project-14",
     slug: "apartment-ceiling-window-sealing-shorouk",
     typeKey: "apartments",
+    sectionKey: "lines",
     title: {
       en: "Ceiling Leveling & Window Sealing - Al Shorouk",
       ar: "ضبط المناسيب وعزل النوافذ لشقة بالشروق",
@@ -385,6 +394,138 @@ export const projects: ProjectItem[] = [
     area: 200,
     duration: { en: "2.5 months", ar: "شهران ونصف" },
     images: galleryOf("apartment-ceiling-window-sealing-shorouk", 6), // TODO: set the real image count
+  },
+  {
+    id: "project-15",
+    slug: "prefab-sandwich-panel-house-port-said",
+    typeKey: "apartments",
+    sectionKey: "residentialFinishing",
+    title: {
+      en: "Prefabricated Sandwich Panel House - Port Said",
+      ar: "إنشاء مبنى سكني سابق التجهيز (ساندوتش بانل) ببورسعيد",
+    },
+    sector: SECTORS.residential,
+    section: {
+      en: "Integrated Residential Finishing",
+      ar: "تشطيبات سكنية متكاملة",
+    },
+    location: LOCATIONS.portSaid,
+    year: both("2022"),
+    status: STATUS.completed,
+    client: { en: "Private client", ar: "عميل خاص" },
+    area: 120,
+    duration: { en: "30 days", ar: "30 يوم" },
+    images: galleryOf("prefab-sandwich-panel-house-port-said", 11), // TODO: set the real image count
+  },
+  {
+    id: "project-16",
+    slug: "super-lux-apartment-fifth-district-obour",
+    typeKey: "apartments",
+    sectionKey: "residentialFinishing",
+    title: {
+      en: "Super Lux Apartment Finishing - 5th District, Obour City",
+      ar: "تشطيب شقة سكنية سوبر لوكس بالحي الخامس - مدينة العبور",
+    },
+    sector: SECTORS.residential,
+    section: {
+      en: "Integrated Residential Finishing",
+      ar: "تشطيبات سكنية متكاملة",
+    },
+    location: LOCATIONS.obour,
+    year: both("2025"),
+    status: STATUS.completed,
+    client: { en: "Private client", ar: "عميل خاص" },
+    area: 180,
+    duration: { en: "3 months", ar: "3 أشهر" },
+    images: galleryOf("super-lux-apartment-fifth-district-obour", 13), // TODO: set the real image count
+  },
+  {
+    id: "project-17",
+    slug: "ultra-super-lux-apartment-sixth-district-obour",
+    typeKey: "apartments",
+    sectionKey: "residentialFinishing",
+    title: {
+      en: "Ultra Super Lux Apartment Finishing - 6th District, Obour City",
+      ar: "تشطيب شقة سكنية ألترا سوبر لوكس بالحي السادس - مدينة العبور",
+    },
+    sector: SECTORS.residential,
+    section: {
+      en: "Integrated Residential Finishing",
+      ar: "تشطيبات سكنية متكاملة",
+    },
+    location: LOCATIONS.obour6,
+    year: both("2024"),
+    status: STATUS.completed,
+    client: { en: "Private client", ar: "عميل خاص" },
+    area: 200,
+    duration: { en: "3 months", ar: "3 أشهر" },
+    images: galleryOf("ultra-super-lux-apartment-sixth-district-obour", 14), // TODO: set the real image count
+  },
+  {
+    id: "project-18",
+    slug: "super-lux-garden-apartment-third-district-obour",
+    typeKey: "apartments",
+    sectionKey: "residentialFinishing",
+    title: {
+      en: "Super Lux Ground Floor Apartment Finishing with Garden - 3rd District, Obour City",
+      ar: "تشطيب شقة سكنية سوبر لوكس أرضي بحديقة بالحي الثالث - مدينة العبور",
+    },
+    sector: SECTORS.residential,
+    section: {
+      en: "Integrated Residential Finishing",
+      ar: "تشطيبات سكنية متكاملة",
+    },
+    location: LOCATIONS.obour3,
+    year: both("2023"),
+    status: STATUS.completed,
+    client: { en: "Private client", ar: "عميل خاص" },
+    area: 220,
+    duration: { en: "3.5 months", ar: "3 أشهر ونصف" },
+    images: galleryOf("super-lux-garden-apartment-third-district-obour", 8), // TODO: set the real image count
+  },
+  {
+    id: "project-19",
+    slug: "super-lux-apartment-new-nozha-cairo",
+    typeKey: "apartments",
+    sectionKey: "residentialFinishing",
+    title: {
+      en: "Super Lux Apartment Finishing - New Nozha, Cairo",
+      ar: "تشطيب شقة سكنية سوبر لوكس بالنزهة الجديدة - القاهرة",
+    },
+    sector: SECTORS.residential,
+    section: {
+      en: "Integrated Residential Finishing",
+      ar: "تشطيبات سكنية متكاملة",
+    },
+    location: LOCATIONS.newNozha,
+    year: both("2025"),
+    status: STATUS.completed,
+    client: { en: "Private client", ar: "عميل خاص" },
+    area: 190,
+    duration: { en: "3 months", ar: "3 أشهر" },
+    images: galleryOf("super-lux-apartment-new-nozha-cairo", 12), // TODO: set the real image count
+  },
+  {
+    id: "project-20",
+    slug: "residential-building-facades-maamoura-compound-alexandria",
+    typeKey: "apartments", // TODO: this is a building facade project, pick the matching type
+    sectionKey: "residentialFinishing",
+    title: {
+      en: "Residential Building Facade Finishing - Maamoura Compound, Alexandria",
+      ar: "تشطيب واجهات عمارة سكنية بكمباوند المعمورة - الإسكندرية",
+    },
+    sector: SECTORS.residential,
+    section: {
+      en: "Integrated Residential Finishing",
+      ar: "تشطيبات سكنية متكاملة",
+    },
+    location: LOCATIONS.maamoura,
+    year: both("2023"),
+    status: STATUS.completed,
+    client: { en: "Private client", ar: "عميل خاص" },
+    area: 450,
+    duration: { en: "3 months", ar: "3 أشهر" },
+    images: galleryOf("residential-building-facades-maamoura-compound-alexandria", 6), // TODO: set the real image count
   },
 ];
 

@@ -1,19 +1,25 @@
 import type { FilterKey, Locale, ProjectItem } from "./projects";
 
 import { apartmentRenovationAlAshgar } from "./project-eight";
+import { superLuxGardenApartmentThirdDistrictObour } from "./project-eighteen";
 import { apartmentUpgradeSheikhZayed } from "./project-eleven";
+import { prefabSandwichPanelHousePortSaid } from "./project-fifteen";
 import { concreteFishFarms } from "./project-five";
 import { healthyPharmacies } from "./project-four";
+import { apartmentCeilingWindowSealingShorouk } from "./project-fourteen";
 import { duplexFitOut5thSettlement } from "./project-nine";
+import { superLuxApartmentNewNozhaCairo } from "./project-nineteen";
 import { fishFarmFoundations } from "./project-one";
 import { borderGuardBuildings } from "./project-seven";
+import { ultraSuperLuxApartmentSixthDistrictObour } from "./project-seventeen";
 import { centralLabs } from "./project-six";
+import { superLuxApartmentFifthDistrictObour } from "./project-sixteen";
 import { apartmentRenovationMaadiTower } from "./project-ten";
-import { diceClothingStores } from "./project-three";
-import { shrimpFishingBuilding } from "./project-two";
-import { porcelainFlooringHeliopolis } from "./project-twelve";
 import { apartmentStructuralRepairNasrCity } from "./project-therteen";
-import { apartmentCeilingWindowSealingShorouk } from "./project-fourteen";
+import { diceClothingStores } from "./project-three";
+import { porcelainFlooringHeliopolis } from "./project-twelve";
+import { residentialBuildingFacadesMaamouraAlexandria } from "./project-twenty";
+import { shrimpFishingBuilding } from "./project-two";
 
 export * from "./projects";
 
@@ -32,6 +38,12 @@ export const projects: ProjectItem[] = [
   porcelainFlooringHeliopolis,
   apartmentStructuralRepairNasrCity,
   apartmentCeilingWindowSealingShorouk,
+  prefabSandwichPanelHousePortSaid,
+  superLuxApartmentFifthDistrictObour,
+  ultraSuperLuxApartmentSixthDistrictObour,
+  superLuxGardenApartmentThirdDistrictObour,
+  superLuxApartmentNewNozhaCairo,
+  residentialBuildingFacadesMaamouraAlexandria,
 ];
 
 /**
