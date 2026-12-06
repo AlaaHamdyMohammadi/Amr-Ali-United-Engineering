@@ -29,7 +29,14 @@ export const LOCATIONS = {
   obour6: { en: "6th District, Obour City", ar: "الحي السادس - مدينة العبور" },
   obour3: { en: "3rd District, Obour City", ar: "الحي الثالث - مدينة العبور" },
   newNozha: { en: "New Nozha, Cairo", ar: "النزهة الجديدة - القاهرة" },
-  maamoura: { en: "Maamoura Compound, Alexandria", ar: "كمباوند المعمورة - الإسكندرية" },
+  maamoura: {
+    en: "Maamoura Compound, Alexandria",
+    ar: "كمباوند المعمورة - الإسكندرية",
+  },
+  lagoonSuez: { en: "Lagoon Village, Suez", ar: "قرية لاجون - محافظة السويس" },
+  laVista: { en: "La Vista Compound, Cairo", ar: "كمباوند لافيستا - القاهرة" },
+  mokattam: { en: "Mokattam, Cairo", ar: "المقطم - محافظة القاهرة" },
+  narges: { en: "Narges District, New Cairo", ar: "حي النرجس - القاهرة الجديدة" },
 } satisfies Record<string, Localized>;
 
 export const STATUS = {

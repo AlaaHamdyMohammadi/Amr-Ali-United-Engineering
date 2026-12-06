@@ -82,6 +82,13 @@ const LOCATIONS = {
     en: "Maamoura Compound, Alexandria",
     ar: "كمباوند المعمورة - الإسكندرية",
   },
+  lagoonSuez: { en: "Lagoon Village, Suez", ar: "قرية لاجون - محافظة السويس" },
+  laVista: { en: "La Vista Compound, Cairo", ar: "كمباوند لافيستا - القاهرة" },
+  mokattam: { en: "Mokattam, Cairo", ar: "المقطم - محافظة القاهرة" },
+  narges: {
+    en: "Narges District, New Cairo",
+    ar: "حي النرجس - القاهرة الجديدة",
+  },
 } satisfies Record<string, Localized>;
 
 const STATUS = {
@@ -525,7 +532,126 @@ export const projects: ProjectItem[] = [
     client: { en: "Private client", ar: "عميل خاص" },
     area: 450,
     duration: { en: "3 months", ar: "3 أشهر" },
-    images: galleryOf("residential-building-facades-maamoura-compound-alexandria", 6), // TODO: set the real image count
+    images: galleryOf(
+      "residential-building-facades-maamoura-compound-alexandria",
+      6,
+    ), // TODO: set the real image count
+  },
+  {
+    id: "project-21",
+    slug: "landscape-site-works-lagoon-village-suez",
+    typeKey: "apartments", // TODO: this is a landscape project, pick the matching type
+    sectionKey: "luxuryComplexes", // TODO: use your key for luxury compound design
+    title: {
+      en: "Landscape and General Site Development - Lagoon Village, Suez",
+      ar: "لاندسكيب وتنسيق الموقع العام بقرية لاجون - محافظة السويس",
+    },
+    sector: SECTORS.residential,
+    section: {
+      en: "Luxury Compound Design",
+      ar: "تصميم مجمعات فاخرة",
+    },
+    location: LOCATIONS.lagoonSuez,
+    year: both("2023"),
+    status: STATUS.completed,
+    client: {
+      en: "Lagoon Village Management / Real Estate Development Division",
+      ar: "إدارة قرية لاجون / قطاع التطوير العقاري",
+    },
+    area: 4500, // TODO: confirm the exact figure
+    duration: { en: "4 months", ar: "4 أشهر" },
+    images: galleryOf("landscape-site-works-lagoon-village-suez", 6), // TODO: set the real image count
+  },
+  {
+    id: "project-22",
+    slug: "landscape-pools-la-vista-compound-cairo",
+    typeKey: "apartments", // TODO: this is a landscape and pools project, pick the matching type
+    sectionKey: "luxuryComplexes", // TODO: use your key for luxury compound design
+    title: {
+      en: "Landscape, Site Development and Swimming Pools - La Vista Compound, Cairo",
+      ar: "لاندسكيب وتنسيق الموقع العام وحمامات السباحة بكمباوند لافيستا - القاهرة",
+    },
+    sector: SECTORS.residential,
+    section: {
+      en: "Luxury Compound Design",
+      ar: "تصميم مجمعات فاخرة",
+    },
+    location: LOCATIONS.laVista,
+    year: both("2022"),
+    status: STATUS.completed,
+    client: {
+      en: "La Vista Compound Management / Real Estate Development Division",
+      ar: "إدارة كمباوند لافيستا / قطاع التطوير العقاري",
+    },
+    area: 5000,
+    duration: { en: "5 months", ar: "5 أشهر" },
+    images: galleryOf("landscape-pools-la-vista-compound-cairo", 11), // TODO: set the real image count
+  },
+  {
+    id: "project-23",
+    slug: "smart-lighting-control-apartment-mokattam-cairo",
+    typeKey: "apartments",
+    sectionKey: "homeSystems", // TODO: use your key for smart home systems integration
+    title: {
+      en: "Smart Lighting Control System for a Residential Apartment - Mokattam, Cairo",
+      ar: "إنشاء وتكامل نظام تحكم ذكي في الإضاءة لشقة سكنية بالمقطم",
+    },
+    sector: SECTORS.residential,
+    section: {
+      en: "Smart Home Systems Integration",
+      ar: "تكامل أنظمة المنزل الذكي",
+    },
+    location: LOCATIONS.mokattam,
+    year: both("2025"),
+    status: STATUS.completed,
+    client: { en: "Private client", ar: "عميل خاص" },
+    area: 185, // TODO: confirm the exact figure
+    duration: { en: "2 months", ar: "شهران" },
+    images: galleryOf("smart-lighting-control-apartment-mokattam-cairo", 10), // TODO: set the real image count
+  },
+  {
+    id: "project-24",
+    slug: "smart-home-villa-narges-new-cairo",
+    typeKey: "villas", // TODO: this is a villa, pick the matching type from your list
+    sectionKey: "homeSystems", // TODO: use your key for smart home systems integration
+    title: {
+      en: "Construction, Finishing and Smart Home Integration - Narges Villa, Cairo",
+      ar: "إنشاء وتشطيب وتكامل أنظمة المنزل الذكي لفيلا النرجس - القاهرة",
+    },
+    sector: SECTORS.residential,
+    section: {
+      en: "Smart Home Systems Integration",
+      ar: "تكامل أنظمة المنزل الذكي",
+    },
+    location: LOCATIONS.narges,
+    year: both("2025"),
+    status: STATUS.completed,
+    client: { en: "Private client", ar: "عميل خاص" },
+    area: 550,
+    duration: { en: "6 months", ar: "6 أشهر" },
+    images: galleryOf("smart-home-villa-narges-new-cairo", 15), // TODO: set the real image count
+  },
+  {
+    id: "project-25",
+    slug: "villa-construction-finishing-sixth-district-obour",
+    typeKey: "villas", // TODO: pick the matching type from your list
+    sectionKey: "residentialUnits", // TODO: use your key for custom villas and residential units
+    title: {
+      en: "Villa Construction and Finishing - 6th District, Obour City",
+      ar: "إنشاء وتشطيب فيلا سكنية بالحي السادس - مدينة العبور",
+    },
+    sector: SECTORS.residential,
+    section: {
+      en: "Custom Villas and Residential Units",
+      ar: "فلل ووحدات سكنية مخصصة",
+    },
+    location: LOCATIONS.obour6,
+    year: both("2023"),
+    status: STATUS.completed,
+    client: { en: "Private client", ar: "عميل خاص" },
+    area: 450, // TODO: confirm the exact figure
+    duration: { en: "6 months", ar: "6 أشهر" },
+    images: galleryOf("villa-construction-finishing-sixth-district-obour", 10), // TODO: set the real image count
   },
 ];
 

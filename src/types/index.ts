@@ -19,6 +19,11 @@ import { apartmentStructuralRepairNasrCity } from "./project-therteen";
 import { diceClothingStores } from "./project-three";
 import { porcelainFlooringHeliopolis } from "./project-twelve";
 import { residentialBuildingFacadesMaamouraAlexandria } from "./project-twenty";
+import { landscapeSiteWorksLagoonVillageSuez } from "./project-twenty-one";
+import { landscapePoolsLaVistaCompoundCairo } from "./project-twenty-two";
+import { smartLightingControlApartmentMokattamCairo } from "./project-twenty-three";
+import { smartHomeVillaNargesNewCairo } from "./project-twenty-four";
+import { villaConstructionFinishingSixthDistrictObour } from "./project-twenty-five";
 import { shrimpFishingBuilding } from "./project-two";
 
 export * from "./projects";
@@ -44,6 +49,11 @@ export const projects: ProjectItem[] = [
   superLuxGardenApartmentThirdDistrictObour,
   superLuxApartmentNewNozhaCairo,
   residentialBuildingFacadesMaamouraAlexandria,
+  landscapeSiteWorksLagoonVillageSuez,
+  landscapePoolsLaVistaCompoundCairo,
+  smartLightingControlApartmentMokattamCairo,
+  smartHomeVillaNargesNewCairo,
+  villaConstructionFinishingSixthDistrictObour,
 ];
 
 /**
