@@ -16,14 +16,22 @@ import { centralLabs } from "./project-six";
 import { superLuxApartmentFifthDistrictObour } from "./project-sixteen";
 import { apartmentRenovationMaadiTower } from "./project-ten";
 import { apartmentStructuralRepairNasrCity } from "./project-therteen";
+import { gplazaFoodHub6thOfOctober } from "./project-therty";
+import { facadesEgyptRealEstateAdminBuildingsCairo } from "./project-therty-one";
+import { facadesInteriorsGeneralAdminComplexNasrCity } from "./project-therty-two";
+import { facadesFinishingGermanUniversityFirstSettlement } from "./project-therty-three";
 import { diceClothingStores } from "./project-three";
 import { porcelainFlooringHeliopolis } from "./project-twelve";
 import { residentialBuildingFacadesMaamouraAlexandria } from "./project-twenty";
-import { landscapeSiteWorksLagoonVillageSuez } from "./project-twenty-one";
-import { landscapePoolsLaVistaCompoundCairo } from "./project-twenty-two";
-import { smartLightingControlApartmentMokattamCairo } from "./project-twenty-three";
-import { smartHomeVillaNargesNewCairo } from "./project-twenty-four";
+import { adminRoomsFaroukMallCairo } from "./project-twenty-eight";
 import { villaConstructionFinishingSixthDistrictObour } from "./project-twenty-five";
+import { smartHomeVillaNargesNewCairo } from "./project-twenty-four";
+import { facadesAlTawheedBuildingPortSaid } from "./project-twenty-nine";
+import { landscapeSiteWorksLagoonVillageSuez } from "./project-twenty-one";
+import { medicalResearchComplexNozhaCityCenterNewCairo } from "./project-twenty-seven";
+import { healthUnitsComplexStructureGiza } from "./project-twenty-six";
+import { smartLightingControlApartmentMokattamCairo } from "./project-twenty-three";
+import { landscapePoolsLaVistaCompoundCairo } from "./project-twenty-two";
 import { shrimpFishingBuilding } from "./project-two";
 
 export * from "./projects";
@@ -54,6 +62,14 @@ export const projects: ProjectItem[] = [
   smartLightingControlApartmentMokattamCairo,
   smartHomeVillaNargesNewCairo,
   villaConstructionFinishingSixthDistrictObour,
+  healthUnitsComplexStructureGiza,
+  medicalResearchComplexNozhaCityCenterNewCairo,
+  adminRoomsFaroukMallCairo,
+  facadesAlTawheedBuildingPortSaid,
+  gplazaFoodHub6thOfOctober,
+  facadesEgyptRealEstateAdminBuildingsCairo,
+  facadesInteriorsGeneralAdminComplexNasrCity,
+  facadesFinishingGermanUniversityFirstSettlement,
 ];
 
 /**

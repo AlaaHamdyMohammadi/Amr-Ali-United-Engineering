@@ -36,7 +36,19 @@ export const LOCATIONS = {
   lagoonSuez: { en: "Lagoon Village, Suez", ar: "قرية لاجون - محافظة السويس" },
   laVista: { en: "La Vista Compound, Cairo", ar: "كمباوند لافيستا - القاهرة" },
   mokattam: { en: "Mokattam, Cairo", ar: "المقطم - محافظة القاهرة" },
-  narges: { en: "Narges District, New Cairo", ar: "حي النرجس - القاهرة الجديدة" },
+  narges: {
+    en: "Narges District, New Cairo",
+    ar: "حي النرجس - القاهرة الجديدة",
+  },
+  giza: { en: "Giza Governorate", ar: "محافظة الجيزة" },
+  october6: {
+    en: "6th of October City, Cairo Governorate",
+    ar: "مدينة السادس من أكتوبر - محافظة القاهرة",
+  },
+  firstSettlement: {
+    en: "First Settlement, New Cairo",
+    ar: "التجمع الأول - القاهرة الجديدة - محافظة القاهرة",
+  },
 } satisfies Record<string, Localized>;
 
 export const STATUS = {

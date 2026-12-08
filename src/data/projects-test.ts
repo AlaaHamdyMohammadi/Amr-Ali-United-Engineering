@@ -89,6 +89,15 @@ const LOCATIONS = {
     en: "Narges District, New Cairo",
     ar: "حي النرجس - القاهرة الجديدة",
   },
+  giza: { en: "Giza Governorate", ar: "محافظة الجيزة" },
+  october6: {
+    en: "6th of October City, Cairo Governorate",
+    ar: "مدينة السادس من أكتوبر - محافظة القاهرة",
+  },
+  firstSettlement: {
+    en: "First Settlement, New Cairo",
+    ar: "التجمع الأول - القاهرة الجديدة - محافظة القاهرة",
+  },
 } satisfies Record<string, Localized>;
 
 const STATUS = {
@@ -652,6 +661,212 @@ export const projects: ProjectItem[] = [
     area: 450, // TODO: confirm the exact figure
     duration: { en: "6 months", ar: "6 أشهر" },
     images: galleryOf("villa-construction-finishing-sixth-district-obour", 10), // TODO: set the real image count
+  },
+  {
+    id: "project-26",
+    slug: "health-units-complex-structure-giza",
+    typeKey: "interiors", // TODO: pick the matching type from your list
+    sectionKey: "offices", // TODO: use your key for offices and administrative headquarters
+    title: {
+      en: "Building Construction for a Health Units Complex - Giza Governorate",
+      ar: "إنشاءات مباني لمجمع وحدات صحية بمحافظة الجيزة",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Offices and Administrative Headquarters",
+      ar: "مكاتب ومقرات ادارية",
+    },
+    location: LOCATIONS.giza,
+    year: both("2019"),
+    status: STATUS.completed,
+    client: {
+      en: "Property owner / Private sector",
+      ar: "جهة مالكة / قطاع خاص",
+    },
+    area: 1200, // TODO: confirm the exact figure
+    duration: { en: "8 months", ar: "8 أشهر" }, // TODO: confirm the actual duration
+    images: galleryOf("health-units-complex-structure-giza", 17), // TODO: set the real image count
+  },
+  {
+    id: "project-27",
+    slug: "medical-research-complex-nozha-city-center-new-cairo",
+    typeKey: "interiors", // TODO: pick the matching type from your list
+    sectionKey: "offices", // TODO: use the same key as project 26
+    title: {
+      en: "Construction and Finishing of the Medical Research Complex (Nozha City Center) - New Cairo",
+      ar: "إنشاء وتشطيب مجمع البحوث الطبية (Nozha City Center) بالقاهرة الجديدة",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Offices and Administrative Headquarters",
+      ar: "مكاتب ومقرات ادارية",
+    },
+    location: LOCATIONS.newCairo,
+    year: both("2019"),
+    status: STATUS.completed,
+    client: {
+      en: "Private sector / Investment entity",
+      ar: "قطاع خاص / جهة استثمارية",
+    },
+    area: 2400, // TODO: confirm the exact figure
+    duration: { en: "12 months", ar: "12 شهر" }, // TODO: confirm the actual duration
+    images: galleryOf(
+      "medical-research-complex-nozha-city-center-new-cairo",
+      14,
+    ), // TODO: set the real image count
+  },
+  {
+    id: "project-28",
+    slug: "admin-rooms-farouk-mall-cairo",
+    typeKey: "interiors", // TODO: pick the matching type from your list
+    sectionKey: "offices", // TODO: use the same key as projects 26 and 27
+    title: {
+      en: "Building Works for Administrative Rooms in the Farouk Commercial Mall Hall - Cairo Governorate",
+      ar: "إنشاءات مباني لغرف إدارية بصالة مول الفاروق التجاري بمحافظة القاهرة",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Offices and Administrative Headquarters",
+      ar: "مكاتب ومقرات ادارية",
+    },
+    location: LOCATIONS.cairo,
+    year: both("2023"),
+    status: STATUS.completed,
+    client: {
+      en: "Farouk Commercial Mall Management / Commercial sector",
+      ar: "إدارة مول الفاروق التجاري / قطاع تجاري",
+    },
+    area: 450, // TODO: confirm the exact figure
+    duration: { en: "4 months", ar: "4 أشهر" }, // TODO: confirm the actual duration
+    images: galleryOf("admin-rooms-farouk-mall-cairo", 7), // TODO: set the real image count
+  },
+  {
+    id: "project-29",
+    slug: "facades-al-tawheed-building-port-said",
+    typeKey: "interiors", // TODO: pick the matching type from your list
+    sectionKey: "offices", // TODO: use the same key as projects 26 to 28
+    title: {
+      en: "Facades of the Al Tawheed General Trading Building - Port Said Governorate",
+      ar: "واجهات مبنى التوحيد للتجارة العامة بمحافظة بورسعيد",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Offices and Administrative Headquarters",
+      ar: "مكاتب ومقرات ادارية",
+    },
+    location: LOCATIONS.portSaid,
+    year: both("2020"),
+    status: STATUS.completed,
+    client: {
+      en: "Al Tawheed General Trading Company / Commercial sector",
+      ar: "شركة التوحيد للتجارة العامة / قطاع تجاري",
+    },
+    area: 1100, // TODO: confirm the exact figure
+    duration: { en: "5 months", ar: "5 أشهر" }, // TODO: confirm the actual duration
+    images: galleryOf("facades-al-tawheed-building-port-said", 4), // TODO: set the real image count
+  },
+  {
+    id: "project-30",
+    slug: "gplaza-food-hub-6th-of-october",
+    typeKey: "interiors", // TODO: pick the matching type from your list
+    sectionKey: "offices", // TODO: use the same key as projects 26 to 29
+    title: {
+      en: "Construction of the GPlaza Food Hub Commercial and Restaurant Complex - 6th of October City",
+      ar: "إنشاء مجمع تجاري ومطاعم جي بلازا (GPlaza Food Hub) بمدينة السادس من أكتوبر",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Offices and Administrative Headquarters",
+      ar: "مكاتب ومقرات ادارية",
+    },
+    location: LOCATIONS.october6,
+    year: both("2022"),
+    status: STATUS.completed,
+    client: {
+      en: "Real Estate Development Division / GPlaza Management",
+      ar: "قطاع التطوير العقاري / إدارة جي بلازا (GPlaza)",
+    },
+    area: 4200, // TODO: confirm the exact figure
+    duration: { en: "14 months", ar: "14 شهر" }, // TODO: confirm the actual duration
+    images: galleryOf("gplaza-food-hub-6th-of-october", 7), // TODO: set the real image count
+  },
+  {
+    id: "project-31",
+    slug: "facades-egypt-real-estate-admin-buildings-cairo",
+    typeKey: "interiors", // TODO: use the same type key as projects 26 to 30
+    sectionKey: "premium", // TODO: new section, use your key for premium administrative finishing
+    title: {
+      en: "Facade Finishing for Administrative Buildings of Egypt Real Estate Company - Cairo Governorate",
+      ar: "تشطيب واجهات مباني إدارية لشركة عقارات مصر بمحافظة القاهرة",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Premium Administrative Finishing",
+      ar: "تشطيبات ادارية مميزة",
+    },
+    location: LOCATIONS.cairo,
+    year: both("2022"),
+    status: STATUS.completed,
+    client: {
+      en: "Egypt Real Estate Company / Real estate development sector",
+      ar: "شركة عقارات مصر / قطاع التطوير العقاري",
+    },
+    area: 1800, // TODO: confirm the exact figure
+    duration: { en: "6 months", ar: "6 أشهر" }, // TODO: confirm the actual duration
+    images: galleryOf("facades-egypt-real-estate-admin-buildings-cairo", 4), // TODO: set the real image count
+  },
+  {
+    id: "project-32",
+    slug: "facades-interiors-general-admin-complex-nasr-city",
+    typeKey: "interiors", // TODO: use the same type key as projects 26 to 30
+    sectionKey: "premium", // TODO: same key as project 31
+    title: {
+      en: "Facades and Interior Finishing for the General Administrative Complex - Nasr City",
+      ar: "واجهات وتشطيبات داخلية للمجمع الإداري العام بمدينة نصر",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Premium Administrative Finishing",
+      ar: "تشطيبات ادارية مميزة",
+    },
+    location: LOCATIONS.nasrCity,
+    year: both("2019"),
+    status: STATUS.completed,
+    client: {
+      en: "Administrative sector / Property owner",
+      ar: "قطاع إداري / جهة مالكة",
+    },
+    area: 6500, // TODO: confirm the exact figure
+    duration: { en: "14 months", ar: "14 شهر" }, // TODO: confirm the actual duration
+    images: galleryOf("facades-interiors-general-admin-complex-nasr-city", 6), // TODO: set the real image count
+  },
+  {
+    id: "project-33",
+    slug: "facades-finishing-german-university-first-settlement",
+    typeKey: "interiors", // TODO: use the same type key as projects 26 to 30
+    sectionKey: "premium", // TODO: same key as projects 31 and 32
+    title: {
+      en: "Facades and Finishing for the German University - First Settlement",
+      ar: "واجهات وتشطيبات الجامعة الألمانية بالتجمع الأول",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Premium Administrative Finishing",
+      ar: "تشطيبات ادارية مميزة",
+    },
+    location: LOCATIONS.firstSettlement,
+    year: both("2023"),
+    status: STATUS.completed,
+    client: {
+      en: "German University / Education sector",
+      ar: "الجامعة الألمانية / قطاع تعليمي",
+    },
+    area: 5500, // TODO: confirm the exact figure
+    duration: { en: "12 months", ar: "12 شهر" }, // TODO: confirm the actual duration
+    images: galleryOf(
+      "facades-finishing-german-university-first-settlement",
+      23,
+    ), // TODO: set the real image count
   },
 ];
 
