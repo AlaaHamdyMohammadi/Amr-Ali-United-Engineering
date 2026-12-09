@@ -49,6 +49,34 @@ export const LOCATIONS = {
     en: "First Settlement, New Cairo",
     ar: "التجمع الأول - القاهرة الجديدة - محافظة القاهرة",
   },
+  nozhaStreet: {
+    en: "Nozha Street, Cairo Governorate",
+    ar: "شارع النزهة - محافظة القاهرة",
+  },
+  abuQirAlexandria: {
+    en: "Abu Qir Street, Alexandria",
+    ar: "شارع أبو قير - محافظة الإسكندرية",
+  },
+  saadZaghloulAlexandria: {
+    en: "Saad Zaghloul Street, Alexandria",
+    ar: "شارع سعد زغلول - محافظة الإسكندرية",
+  },
+  heliopolisCairo: {
+    en: "Heliopolis, Cairo Governorate",
+    ar: "مصر الجديدة - محافظة القاهرة",
+  },
+  lagittaAlexandria: {
+    en: "Al Lagitta Street, Alexandria",
+    ar: "شارع اللاجتيه - محافظة الإسكندرية",
+  },
+  wahatRoadOctober6: {
+    en: "Wahat Road, 6th of October City, Giza Governorate",
+    ar: "طريق الواحات - مدينة السادس من أكتوبر - محافظة الجيزة",
+  },
+  oldKatameya: {
+    en: "Old Katameya, Cairo Governorate",
+    ar: "القطامية القديمة - محافظة القاهرة",
+  },
 } satisfies Record<string, Localized>;
 
 export const STATUS = {

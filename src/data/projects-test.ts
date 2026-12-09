@@ -98,6 +98,34 @@ const LOCATIONS = {
     en: "First Settlement, New Cairo",
     ar: "التجمع الأول - القاهرة الجديدة - محافظة القاهرة",
   },
+  nozhaStreet: {
+    en: "Nozha Street, Cairo Governorate",
+    ar: "شارع النزهة - محافظة القاهرة",
+  },
+  abuQirAlexandria: {
+    en: "Abu Qir Street, Alexandria",
+    ar: "شارع أبو قير - محافظة الإسكندرية",
+  },
+  saadZaghloulAlexandria: {
+    en: "Saad Zaghloul Street, Alexandria",
+    ar: "شارع سعد زغلول - محافظة الإسكندرية",
+  },
+  heliopolisCairo: {
+    en: "Heliopolis, Cairo Governorate",
+    ar: "مصر الجديدة - محافظة القاهرة",
+  },
+  lagittaAlexandria: {
+    en: "Al Lagitta Street, Alexandria",
+    ar: "شارع اللاجتيه - محافظة الإسكندرية",
+  },
+  wahatRoadOctober6: {
+    en: "Wahat Road, 6th of October City, Giza Governorate",
+    ar: "طريق الواحات - مدينة السادس من أكتوبر - محافظة الجيزة",
+  },
+  oldKatameya: {
+    en: "Old Katameya, Cairo Governorate",
+    ar: "القطامية القديمة - محافظة القاهرة",
+  },
 } satisfies Record<string, Localized>;
 
 const STATUS = {
@@ -867,6 +895,246 @@ export const projects: ProjectItem[] = [
       "facades-finishing-german-university-first-settlement",
       23,
     ), // TODO: set the real image count
+  },
+  {
+    id: "project-34",
+    slug: "healthy-pharmacy-facade-renovation-nozha-street-cairo",
+    typeKey: "interiors", // TODO: this is a pharmacy storefront, pick the matching type
+    sectionKey: "commercial", // TODO: new section, use your key for integrated commercial fit-out
+    title: {
+      en: "Renovation and Fit-out of Healthy Pharmacies (Nozha Street Branch) - Cairo Governorate",
+      ar: "تجديد وتجهيز صيدليات هيلثي (فرع شارع النزهة) بمحافظة القاهرة",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Integrated Commercial Fit-out",
+      ar: "تجهيزات تجارية متكاملة",
+    },
+    location: LOCATIONS.nozhaStreet,
+    year: both("2024"),
+    status: STATUS.completed,
+    client: {
+      en: "Healthy Pharmacies chain / Commercial and medical sector",
+      ar: "سلسلة صيدليات هيلثي / قطاع تجاري وطبي",
+    },
+    area: 180, // TODO: confirm the exact figure
+    duration: { en: "2 months", ar: "شهران" }, // TODO: confirm the actual duration
+    images: galleryOf(
+      "healthy-pharmacy-facade-renovation-nozha-street-cairo",
+      29,
+    ), // TODO: set the real image count
+  },
+  {
+    id: "project-35",
+    slug: "dice-underwear-facade-abu-qir-alexandria",
+    typeKey: "interiors", // TODO: this is a pharmacy storefront, pick the matching type
+    sectionKey: "commercial", // TODO: same key as project 34
+    title: {
+      en: "Facade Renovation and Fit-out for DICE Underwear Ready-Made Clothing Company - Abu Qir Branch, Alexandria",
+      ar: "تجديد وتجهيز واجهة شركة دايس للملابس الجاهزة (DICE Underwear) فرع أبو قير بمحافظة الإسكندرية",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Integrated Commercial Fit-out",
+      ar: "تجهيزات تجارية متكاملة",
+    },
+    location: LOCATIONS.abuQirAlexandria,
+    year: both("2023"),
+    status: STATUS.completed,
+    client: {
+      en: "DICE Ready-Made Clothing Company / Retail commercial sector",
+      ar: "شركة دايس للملابس الجاهزة / قطاع التجزئة التجاري",
+    },
+    area: 120, // TODO: confirm the exact figure
+    duration: { en: "1 month", ar: "شهر واحد" }, // TODO: confirm the actual duration
+    images: galleryOf("dice-underwear-facade-abu-qir-alexandria", 3), // TODO: set the real image count
+  },
+  {
+    id: "project-36",
+    slug: "dice-underwear-facade-interiors-saad-zaghloul-alexandria",
+    typeKey: "interiors", // TODO: this is a pharmacy storefront, pick the matching type
+    sectionKey: "commercial", // TODO: same key as projects 34 and 35
+    title: {
+      en: "Facade Renovation and Interior Finishing for DICE Underwear Ready-Made Clothing Company - Saad Zaghloul Street Branch, Alexandria",
+      ar: "تجديد وتجهيز واجهة وتشطيبات شركة دايس للملابس الجاهزة (DICE Underwear) فرع شارع سعد زغلول بمحافظة الإسكندرية",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Integrated Commercial Fit-out",
+      ar: "تجهيزات تجارية متكاملة",
+    },
+    location: LOCATIONS.saadZaghloulAlexandria,
+    year: both("2025"),
+    status: STATUS.completed,
+    client: {
+      en: "DICE Ready-Made Clothing Company / Retail commercial sector",
+      ar: "شركة دايس للملابس الجاهزة / قطاع التجزئة التجاري",
+    },
+    area: 160, // TODO: confirm the exact figure
+    duration: { en: "2 months", ar: "شهران" }, // TODO: confirm the actual duration
+    images: galleryOf(
+      "dice-underwear-facade-interiors-saad-zaghloul-alexandria",
+      8,
+    ), // TODO: set the real image count
+  },
+  {
+    id: "project-37",
+    slug: "dice-underwear-facade-interiors-heliopolis-cairo",
+    typeKey: "interiors", // TODO: this is a pharmacy storefront, pick the matching type
+    sectionKey: "commercial", // TODO: same key as projects 34 to 36
+    title: {
+      en: "Facade Renovation and Interior Finishing for DICE Underwear Ready-Made Clothing Company - Heliopolis Branch, Cairo",
+      ar: "تجديد وتجهيز واجهة وتشطيبات شركة دايس للملابس الجاهزة (DICE Underwear) فرع مصر الجديدة بمحافظة القاهرة",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Integrated Commercial Fit-out",
+      ar: "تجهيزات تجارية متكاملة",
+    },
+    location: LOCATIONS.heliopolisCairo,
+    year: both("2024"),
+    status: STATUS.completed,
+    client: {
+      en: "DICE Ready-Made Clothing Company / Retail commercial sector",
+      ar: "شركة دايس للملابس الجاهزة / قطاع التجزئة التجاري",
+    },
+    area: 140, // TODO: confirm the exact figure
+    duration: { en: "1.5 months", ar: "شهر ونصف" }, // TODO: confirm the actual duration
+    images: galleryOf("dice-underwear-facade-interiors-heliopolis-cairo", 5), // TODO: set the real image count
+  },
+  {
+    id: "project-38",
+    slug: "dice-underwear-facade-interiors-lagitta-street-alexandria",
+    typeKey: "interiors", // TODO: this is a pharmacy storefront, pick the matching type
+    sectionKey: "commercial", // TODO: same key as projects 34 to 37
+    title: {
+      en: "Facade Renovation and Interior Finishing for DICE Underwear Ready-Made Clothing Company - Al Lagitta Street Branch, Alexandria",
+      ar: "تجديد وتجهيز واجهة وتشطيبات شركة دايس للملابس الجاهزة (DICE Underwear) فرع شارع اللاجتيه بمحافظة الإسكندرية",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Integrated Commercial Fit-out",
+      ar: "تجهيزات تجارية متكاملة",
+    },
+    location: LOCATIONS.lagittaAlexandria,
+    year: both("2022"),
+    status: STATUS.completed,
+    client: {
+      en: "DICE Ready-Made Clothing Company / Retail commercial sector",
+      ar: "شركة دايس للملابس الجاهزة / قطاع التجزئة التجاري",
+    },
+    area: 150, // TODO: confirm the exact figure
+    duration: { en: "1.5 months", ar: "شهر ونصف" }, // TODO: confirm the actual duration
+    images: galleryOf(
+      "dice-underwear-facade-interiors-lagitta-street-alexandria",
+      10,
+    ), // TODO: set the real image count
+  },
+  {
+    id: "project-39",
+    slug: "healthy-pharmacy-matar-branch-cairo",
+    typeKey: "interiors", // TODO: this is a pharmacy storefront, pick the matching type
+    sectionKey: "commercial", // TODO: same key as projects 34 to 38
+    title: {
+      en: "Healthy Pharmacies - Matar Branch, Cairo Governorate",
+      ar: "صيدليات هيلثي فرع مطر بمحافظة القاهرة",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Integrated Commercial Fit-out",
+      ar: "تجهيزات تجارية متكاملة",
+    },
+    location: LOCATIONS.cairo,
+    year: both("2024"),
+    status: STATUS.completed,
+    client: {
+      en: "Healthy Pharmacies chain (HEALTHY INTERNATIONAL PHARMACY - HIP) / Matar Pharmacy",
+      ar: "سلسلة صيدليات هيلثي (HEALTHY INTERNATIONAL PHARMACY - HIP) / صيدلية مطر",
+    },
+    area: 220, // TODO: confirm the exact figure
+    duration: { en: "2.5 months", ar: "شهران ونصف" }, // TODO: confirm the actual duration
+    images: galleryOf("healthy-pharmacy-matar-branch-cairo", 9), // TODO: set the real image count
+  },
+  {
+    id: "project-40",
+    slug: "shared-workspace-building-wahat-road-6th-of-october",
+    typeKey: "interiors", // TODO: same type key as the other commercial projects
+    sectionKey: "workspaces", // TODO: new section, use your key for shared workspaces
+    title: {
+      en: "Administrative and Commercial Building (Shared Workspaces) - Wahat Road, 6th of October City",
+      ar: "مبنى إداري وتجاري (بيئات عمل مشتركة) بطريق الواحات - مدينة السادس من أكتوبر",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Shared Workspaces",
+      ar: "بيئات عمل مشتركة",
+    },
+    location: LOCATIONS.wahatRoadOctober6,
+    year: both("2010"),
+    status: STATUS.completed,
+    client: {
+      en: "Administrative and commercial sector / Shared workspaces",
+      ar: "قطاع إداري وتجاري / بيئات عمل مشتركة",
+    },
+    area: 1200, // TODO: confirm the exact figure
+    duration: { en: "10 months", ar: "10 أشهر" }, // TODO: confirm the actual duration
+    images: galleryOf(
+      "shared-workspace-building-wahat-road-6th-of-october",
+      12,
+    ), // TODO: set the real image count
+  },
+  {
+    id: "project-41",
+    slug: "electronic-components-manufacturing-building-helwan-equipment-giza",
+    typeKey: "interiors", // TODO: same type key as the other commercial projects
+    sectionKey: "workspaces", // TODO: same key as project 40
+    title: {
+      en: "Electronic Components Manufacturing Building for Helwan Equipment Company - Giza Governorate",
+      ar: "مبنى تصنيع المكونات الإلكترونية بشركة حلوان للمعدات بمحافظة الجيزة",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Shared Workspaces",
+      ar: "بيئات عمل مشتركة",
+    },
+    location: LOCATIONS.giza,
+    year: both("2014"),
+    status: STATUS.completed,
+    client: {
+      en: "Helwan Equipment Company / Electronic components manufacturing sector",
+      ar: "شركة حلوان للمعدات / قطاع تصنيع المكونات الإلكترونية",
+    },
+    area: 1800, // TODO: confirm the exact figure
+    duration: { en: "8 months", ar: "8 أشهر" }, // TODO: confirm the actual duration
+    images: galleryOf(
+      "electronic-components-manufacturing-building-helwan-equipment-giza",
+      12,
+    ), // TODO: set the real image count
+  },
+  {
+    id: "project-42",
+    slug: "facades-old-katameya-mall-cairo",
+    typeKey: "interiors", // TODO: same type key as the other commercial projects
+    sectionKey: "workspaces", // TODO: same key as projects 40 and 41
+    title: {
+      en: "Facades of the Old Katameya Mall - Cairo Governorate",
+      ar: "واجهات مول القطامية القديمة بمحافظة القاهرة",
+    },
+    sector: SECTORS.commercial, // TODO: check the key in shared.ts
+    section: {
+      en: "Shared Workspaces",
+      ar: "بيئات عمل مشتركة",
+    },
+    location: LOCATIONS.oldKatameya,
+    year: both("2015"),
+    status: STATUS.completed,
+    client: {
+      en: "Commercial and administrative mall project / Commercial development sector",
+      ar: "مشروع مول تجاري وإداري / قطاع التطوير التجاري",
+    },
+    area: 4500, // TODO: confirm the exact figure
+    duration: { en: "12 months", ar: "12 شهراً" }, // TODO: confirm the actual duration
+    images: galleryOf("facades-old-katameya-mall-cairo", 10), // TODO: set the real image count
   },
 ];
 

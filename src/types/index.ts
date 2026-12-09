@@ -7,6 +7,9 @@ import { prefabSandwichPanelHousePortSaid } from "./project-fifteen";
 import { concreteFishFarms } from "./project-five";
 import { healthyPharmacies } from "./project-four";
 import { apartmentCeilingWindowSealingShorouk } from "./project-fourteen";
+import { sharedWorkspaceBuildingWahatRoad6thOfOctober } from "./project-fourty";
+import { electronicComponentsManufacturingBuildingHelwanEquipmentGiza } from "./project-fourty-one";
+import { facadesOldKatameyaMallCairo } from "./project-fourty-two";
 import { duplexFitOut5thSettlement } from "./project-nine";
 import { superLuxApartmentNewNozhaCairo } from "./project-nineteen";
 import { fishFarmFoundations } from "./project-one";
@@ -17,9 +20,15 @@ import { superLuxApartmentFifthDistrictObour } from "./project-sixteen";
 import { apartmentRenovationMaadiTower } from "./project-ten";
 import { apartmentStructuralRepairNasrCity } from "./project-therteen";
 import { gplazaFoodHub6thOfOctober } from "./project-therty";
+import { diceUnderwearFacadeInteriorsLagittaStreetAlexandria } from "./project-therty-eight";
+import { diceUnderwearFacadeAbuQirAlexandria } from "./project-therty-five";
+import { healthyPharmacyFacadeRenovationNozhaStreetCairo } from "./project-therty-four";
+import { healthyPharmacyMatarBranchCairo } from "./project-therty-nine";
 import { facadesEgyptRealEstateAdminBuildingsCairo } from "./project-therty-one";
-import { facadesInteriorsGeneralAdminComplexNasrCity } from "./project-therty-two";
+import { diceUnderwearFacadeInteriorsHeliopolisCairo } from "./project-therty-seven";
+import { diceUnderwearFacadeInteriorsSaadZaghloulAlexandria } from "./project-therty-six";
 import { facadesFinishingGermanUniversityFirstSettlement } from "./project-therty-three";
+import { facadesInteriorsGeneralAdminComplexNasrCity } from "./project-therty-two";
 import { diceClothingStores } from "./project-three";
 import { porcelainFlooringHeliopolis } from "./project-twelve";
 import { residentialBuildingFacadesMaamouraAlexandria } from "./project-twenty";
@@ -70,6 +79,15 @@ export const projects: ProjectItem[] = [
   facadesEgyptRealEstateAdminBuildingsCairo,
   facadesInteriorsGeneralAdminComplexNasrCity,
   facadesFinishingGermanUniversityFirstSettlement,
+  healthyPharmacyFacadeRenovationNozhaStreetCairo,
+  diceUnderwearFacadeAbuQirAlexandria,
+  diceUnderwearFacadeInteriorsSaadZaghloulAlexandria,
+  diceUnderwearFacadeInteriorsHeliopolisCairo,
+  diceUnderwearFacadeInteriorsLagittaStreetAlexandria,
+  healthyPharmacyMatarBranchCairo,
+  sharedWorkspaceBuildingWahatRoad6thOfOctober,
+  electronicComponentsManufacturingBuildingHelwanEquipmentGiza,
+  facadesOldKatameyaMallCairo
 ];
 
 /**
