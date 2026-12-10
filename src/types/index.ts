@@ -9,6 +9,10 @@ import { healthyPharmacies } from "./project-four";
 import { apartmentCeilingWindowSealingShorouk } from "./project-fourteen";
 import { sharedWorkspaceBuildingWahatRoad6thOfOctober } from "./project-fourty";
 import { electronicComponentsManufacturingBuildingHelwanEquipmentGiza } from "./project-fourty-one";
+import { facadesMarineFishingWorkshopsSuez } from "./project-fourty-three";
+import { pharmacyFacultyBuildingGermanUniversityNewCairo } from "./project-fourty-four";
+import { healthyPharmacyHeliopolisCairo } from "./project-fourty-five";
+import { healthyPharmacyMohandessinGiza } from "./project-fourty-six";
 import { facadesOldKatameyaMallCairo } from "./project-fourty-two";
 import { duplexFitOut5thSettlement } from "./project-nine";
 import { superLuxApartmentNewNozhaCairo } from "./project-nineteen";
@@ -87,7 +91,11 @@ export const projects: ProjectItem[] = [
   healthyPharmacyMatarBranchCairo,
   sharedWorkspaceBuildingWahatRoad6thOfOctober,
   electronicComponentsManufacturingBuildingHelwanEquipmentGiza,
-  facadesOldKatameyaMallCairo
+  facadesOldKatameyaMallCairo,
+  facadesMarineFishingWorkshopsSuez,
+  pharmacyFacultyBuildingGermanUniversityNewCairo,
+  healthyPharmacyHeliopolisCairo,
+  healthyPharmacyMohandessinGiza,
 ];
 
 /**

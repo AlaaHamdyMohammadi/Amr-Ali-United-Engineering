@@ -77,6 +77,8 @@ export const LOCATIONS = {
     en: "Old Katameya, Cairo Governorate",
     ar: "القطامية القديمة - محافظة القاهرة",
   },
+  suez: { en: "Suez Governorate", ar: "محافظة السويس" },
+  mohandessinGiza: { en: "Mohandessin, Giza Governorate", ar: "المهندسين - محافظة الجيزة" },
 } satisfies Record<string, Localized>;
 
 export const STATUS = {

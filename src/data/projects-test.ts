@@ -126,6 +126,11 @@ const LOCATIONS = {
     en: "Old Katameya, Cairo Governorate",
     ar: "القطامية القديمة - محافظة القاهرة",
   },
+  mohandessinGiza: {
+    en: "Mohandessin, Giza Governorate",
+    ar: "المهندسين - محافظة الجيزة",
+  },
+  suez: { en: "Suez Governorate", ar: "محافظة السويس" },
 } satisfies Record<string, Localized>;
 
 const STATUS = {
@@ -1135,6 +1140,106 @@ export const projects: ProjectItem[] = [
     area: 4500, // TODO: confirm the exact figure
     duration: { en: "12 months", ar: "12 شهراً" }, // TODO: confirm the actual duration
     images: galleryOf("facades-old-katameya-mall-cairo", 10), // TODO: set the real image count
+  },
+  {
+    id: "project-43",
+    slug: "facades-marine-fishing-workshops-suez",
+    typeKey: "interiors", // TODO: new type, pick the matching type from your list
+    sectionKey: "laboratories", // TODO: new section, use your key for workshops and laboratories
+    title: {
+      en: "Facade Finishing for the Marine Fishing Workshops - Suez Governorate",
+      ar: "تشطيب واجهات معامل الصيد البحري بمحافظة السويس",
+    },
+    sector: SECTORS.industrial, // TODO: new sector, check the key in shared.ts
+    section: {
+      en: "Workshops and Laboratories",
+      ar: "ورش معامل",
+    },
+    location: LOCATIONS.suez,
+    year: both("2019"),
+    status: STATUS.completed,
+    client: {
+      en: "Marine fishing sector / Marine fishing workshops and laboratories",
+      ar: "قطاع الصيد البحري / معامل وورش الصيد البحري",
+    },
+    area: 850, // TODO: confirm the exact figure
+    duration: { en: "5 months", ar: "5 أشهر" }, // TODO: confirm the actual duration
+    images: galleryOf("facades-marine-fishing-workshops-suez", 14), // TODO: set the real image count
+  },
+  {
+    id: "project-44",
+    slug: "pharmacy-faculty-building-german-university-new-cairo",
+    typeKey: "interiors", // TODO: new type, pick the matching type from your list
+    sectionKey: "laboratories", // TODO: same key as project 43
+    title: {
+      en: "Faculty of Pharmacy Building at the German University - New Cairo, Cairo Governorate",
+      ar: "مبنى كلية الصيدلة بالجامعة الألمانية - القاهرة الجديدة بمحافظة القاهرة",
+    },
+    sector: SECTORS.industrial, // TODO: same key as project 43
+    section: {
+      en: "Workshops and Laboratories",
+      ar: "ورش معامل",
+    },
+    location: LOCATIONS.newCairo,
+    year: both("2023"),
+    status: STATUS.completed,
+    client: {
+      en: "German University in Cairo (GUC) / Faculty of Pharmacy",
+      ar: "الجامعة الألمانية بالقاهرة (GUC) / كلية الصيدلة",
+    },
+    area: 2400, // TODO: confirm the exact figure
+    duration: { en: "9 months", ar: "9 أشهر" }, // TODO: confirm the actual duration
+    images: galleryOf("pharmacy-faculty-building-german-university-new-cairo", 17), // TODO: set the real image count
+  },
+  {
+    id: "project-45",
+    slug: "healthy-pharmacy-heliopolis-cairo",
+    typeKey: "interiors", // TODO: new type, pick the matching type from your list
+    sectionKey: "laboratories", // TODO: same key as projects 43 and 44
+    title: {
+      en: "Healthy Pharmacies - Heliopolis Branch, Cairo Governorate",
+      ar: "صيدليات هيلثي بمصر الجديدة بمحافظة القاهرة",
+    },
+    sector: SECTORS.industrial, // TODO: same key as projects 43 and 44, see the note below
+    section: {
+      en: "Workshops and Laboratories",
+      ar: "ورش معامل",
+    },
+    location: LOCATIONS.heliopolisCairo,
+    year: both("2024"),
+    status: STATUS.completed,
+    client: {
+      en: "Healthy Pharmacies chain (HEALTHY INTERNATIONAL PHARMACY - HIP)",
+      ar: "سلسلة صيدليات هيلثي (HEALTHY INTERNATIONAL PHARMACY - HIP)",
+    },
+    area: 180, // TODO: confirm the exact figure
+    duration: { en: "2 months", ar: "شهران" }, // TODO: confirm the actual duration
+    images: galleryOf("healthy-pharmacy-heliopolis-cairo", 5), // TODO: set the real image count
+  },
+  {
+    id: "project-46",
+    slug: "healthy-pharmacy-mohandessin-giza",
+    typeKey: "interiors", // TODO: new type, pick the matching type from your list
+    sectionKey: "laboratories",// TODO: same key as projects 43 to 45
+    title: {
+      en: "Healthy Pharmacies - Mohandessin Branch, Giza Governorate",
+      ar: "صيدليات هيلثي بالمهندسين بمحافظة الجيزة",
+    },
+    sector: SECTORS.industrial, // TODO: same key as projects 43 to 45, see the note below
+    section: {
+      en: "Workshops and Laboratories",
+      ar: "ورش معامل",
+    },
+    location: LOCATIONS.mohandessinGiza,
+    year: both("2020"),
+    status: STATUS.completed,
+    client: {
+      en: "Healthy Pharmacies chain (HEALTHY INTERNATIONAL PHARMACY - HIP)",
+      ar: "سلسلة صيدليات هيلثي (HEALTHY INTERNATIONAL PHARMACY - HIP)",
+    },
+    area: 200, // TODO: confirm the exact figure
+    duration: { en: "2 months", ar: "شهران" }, // TODO: confirm the actual duration
+    images: galleryOf("healthy-pharmacy-mohandessin-giza", 5), // TODO: set the real image count
   },
 ];
 
