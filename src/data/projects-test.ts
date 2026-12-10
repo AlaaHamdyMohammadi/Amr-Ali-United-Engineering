@@ -131,6 +131,10 @@ const LOCATIONS = {
     ar: "المهندسين - محافظة الجيزة",
   },
   suez: { en: "Suez Governorate", ar: "محافظة السويس" },
+  tenthOfRamadan: {
+    en: "10th of Ramadan City - Sharqia",
+    ar: "العاشر من رمضان - الشرقية",
+  },
 } satisfies Record<string, Localized>;
 
 const STATUS = {
@@ -1189,7 +1193,10 @@ export const projects: ProjectItem[] = [
     },
     area: 2400, // TODO: confirm the exact figure
     duration: { en: "9 months", ar: "9 أشهر" }, // TODO: confirm the actual duration
-    images: galleryOf("pharmacy-faculty-building-german-university-new-cairo", 17), // TODO: set the real image count
+    images: galleryOf(
+      "pharmacy-faculty-building-german-university-new-cairo",
+      17,
+    ), // TODO: set the real image count
   },
   {
     id: "project-45",
@@ -1220,7 +1227,7 @@ export const projects: ProjectItem[] = [
     id: "project-46",
     slug: "healthy-pharmacy-mohandessin-giza",
     typeKey: "interiors", // TODO: new type, pick the matching type from your list
-    sectionKey: "laboratories",// TODO: same key as projects 43 to 45
+    sectionKey: "laboratories", // TODO: same key as projects 43 to 45
     title: {
       en: "Healthy Pharmacies - Mohandessin Branch, Giza Governorate",
       ar: "صيدليات هيلثي بالمهندسين بمحافظة الجيزة",
@@ -1240,6 +1247,81 @@ export const projects: ProjectItem[] = [
     area: 200, // TODO: confirm the exact figure
     duration: { en: "2 months", ar: "شهران" }, // TODO: confirm the actual duration
     images: galleryOf("healthy-pharmacy-mohandessin-giza", 5), // TODO: set the real image count
+  },
+  {
+    id: "project-47",
+    slug: "aquaculture-farm-foundations-groundworks-port-said-2024",
+    typeKey: "interiors", // TODO: new type, pick the matching type from your list
+    sectionKey: "factories", // TODO: new section, use your key for factories
+    title: {
+      en: "Fish Farm Foundations - Port Said Governorate",
+      ar: "أساسات مزرعة سمكية بمحافظة بورسعيد",
+    },
+    sector: SECTORS.industrial, // TODO: same key as projects 43 to 46
+    section: {
+      en: "Factories",
+      ar: "مصانع",
+    },
+    location: LOCATIONS.portSaid,
+    year: both("2024"),
+    status: STATUS.ongoing, // TODO: check that STATUS has this value
+    client: {
+      en: "Fish farm project / Fish production and processing sector",
+      ar: "مشروع مزرعة سمكية / قطاع الإنتاج والتصنيع السمكي",
+    },
+    area: 1200, // TODO: confirm the exact figure
+    duration: { en: "6 months", ar: "6 أشهر" }, // TODO: confirm the actual duration
+    images: galleryOf("aquaculture-farm-foundations-groundworks-port-said-2024", 5), // TODO: set the real image count
+  },
+  {
+    id: "project-48",
+    slug: "alfarouqia-factory-warehouse-hangar-tenth-of-ramadan",
+    typeKey: "buildings",
+    sectionKey: "factories",
+    title: {
+      en: "Al Farouqia Factory & Warehouse Hangar - 10th of Ramadan",
+      ar: "هنجر مصنع ومستودع الفاروقية بالعاشر من رمضان",
+    },
+    sector: SECTORS.industrial,
+    section: {
+      en: "Factories",
+      ar: "مصانع",
+    },
+    location: LOCATIONS.tenthOfRamadan,
+    year: both("2024"),
+    status: STATUS.ongoing,
+    client: {
+      en: "Al Farouqia Factory & Warehouse (Industrial Production & Storage)",
+      ar: "مصنع ومستودع الفاروقية / قطاع الإنتاج والتخزين الصناعي",
+    },
+    area: 3500,
+    duration: { en: "10 months", ar: "10 أشهر" },
+    images: galleryOf("alfarouqia-factory-warehouse-hangar-tenth-of-ramadan", 9), // TODO: set the real image count
+  },
+  {
+    id: "project-49",
+    slug: "marine-industries-metal-building-port-said",
+    typeKey: "buildings",
+    sectionKey: "factories",
+    title: {
+      en: "Marine Industries Metal Building - Port Said",
+      ar: "إنشاء مبنى إنشاءات معدنية للصناعات البحرية ببورسعيد",
+    },
+    sector: SECTORS.industrial,
+    section: {
+      en: "Factories",
+      ar: "مصانع",
+    },
+    location: LOCATIONS.portSaid,
+    year: both("2022"),
+    status: STATUS.completed,
+    client: {
+      en: "Marine Industries Sector / Marine Facilities, Port Said",
+      ar: "قطاع الصناعات البحرية / المنشآت البحرية ببورسعيد",
+    },
+    area: 650,
+    duration: { en: "5 months", ar: "5 أشهر" },
+    images: galleryOf("marine-industries-metal-building-port-said", 32), // TODO: set the real image count
   },
 ];
 

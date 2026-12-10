@@ -78,7 +78,14 @@ export const LOCATIONS = {
     ar: "القطامية القديمة - محافظة القاهرة",
   },
   suez: { en: "Suez Governorate", ar: "محافظة السويس" },
-  mohandessinGiza: { en: "Mohandessin, Giza Governorate", ar: "المهندسين - محافظة الجيزة" },
+  mohandessinGiza: {
+    en: "Mohandessin, Giza Governorate",
+    ar: "المهندسين - محافظة الجيزة",
+  },
+  tenthOfRamadan: {
+    en: "10th of Ramadan City - Sharqia",
+    ar: "العاشر من رمضان - الشرقية",
+  },
 } satisfies Record<string, Localized>;
 
 export const STATUS = {

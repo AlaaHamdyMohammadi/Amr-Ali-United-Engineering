@@ -8,11 +8,14 @@ import { concreteFishFarms } from "./project-five";
 import { healthyPharmacies } from "./project-four";
 import { apartmentCeilingWindowSealingShorouk } from "./project-fourteen";
 import { sharedWorkspaceBuildingWahatRoad6thOfOctober } from "./project-fourty";
-import { electronicComponentsManufacturingBuildingHelwanEquipmentGiza } from "./project-fourty-one";
-import { facadesMarineFishingWorkshopsSuez } from "./project-fourty-three";
-import { pharmacyFacultyBuildingGermanUniversityNewCairo } from "./project-fourty-four";
 import { healthyPharmacyHeliopolisCairo } from "./project-fourty-five";
+import { pharmacyFacultyBuildingGermanUniversityNewCairo } from "./project-fourty-four";
+import { electronicComponentsManufacturingBuildingHelwanEquipmentGiza } from "./project-fourty-one";
+import { fishFarmFoundationsPortSaid } from "./project-fourty-seven";
+import { alfarouqiaFactoryWarehouseHangar } from "./project-fourty-eight";
+import { marineIndustriesMetalBuildingPortSaid } from "./project-fourty-nine";
 import { healthyPharmacyMohandessinGiza } from "./project-fourty-six";
+import { facadesMarineFishingWorkshopsSuez } from "./project-fourty-three";
 import { facadesOldKatameyaMallCairo } from "./project-fourty-two";
 import { duplexFitOut5thSettlement } from "./project-nine";
 import { superLuxApartmentNewNozhaCairo } from "./project-nineteen";
@@ -96,6 +99,9 @@ export const projects: ProjectItem[] = [
   pharmacyFacultyBuildingGermanUniversityNewCairo,
   healthyPharmacyHeliopolisCairo,
   healthyPharmacyMohandessinGiza,
+  fishFarmFoundationsPortSaid,
+  alfarouqiaFactoryWarehouseHangar,
+  marineIndustriesMetalBuildingPortSaid,
 ];
 
 /**
