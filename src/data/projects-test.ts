@@ -1271,7 +1271,10 @@ export const projects: ProjectItem[] = [
     },
     area: 1200, // TODO: confirm the exact figure
     duration: { en: "6 months", ar: "6 أشهر" }, // TODO: confirm the actual duration
-    images: galleryOf("aquaculture-farm-foundations-groundworks-port-said-2024", 5), // TODO: set the real image count
+    images: galleryOf(
+      "aquaculture-farm-foundations-groundworks-port-said-2024",
+      5,
+    ), // TODO: set the real image count
   },
   {
     id: "project-48",
@@ -1296,7 +1299,10 @@ export const projects: ProjectItem[] = [
     },
     area: 3500,
     duration: { en: "10 months", ar: "10 أشهر" },
-    images: galleryOf("alfarouqia-factory-warehouse-hangar-tenth-of-ramadan", 9), // TODO: set the real image count
+    images: galleryOf(
+      "alfarouqia-factory-warehouse-hangar-tenth-of-ramadan",
+      9,
+    ), // TODO: set the real image count
   },
   {
     id: "project-49",
@@ -1322,6 +1328,56 @@ export const projects: ProjectItem[] = [
     area: 650,
     duration: { en: "5 months", ar: "5 أشهر" },
     images: galleryOf("marine-industries-metal-building-port-said", 32), // TODO: set the real image count
+  },
+  {
+    id: "project-50",
+    slug: "electronics-factory-facades-first-settlement-cairo",
+    typeKey: "buildings",
+    sectionKey: "lines",
+    title: {
+      en: "Electronics Factory Facades - First Settlement, Cairo",
+      ar: "تنفيذ وتطوير واجهات مصنع الإلكترونيات بالمنطقة الصناعية بالتجمع الأول",
+    },
+    sector: SECTORS.industrial,
+    section: {
+      en: "Production Lines",
+      ar: "خطوط إنتاج",
+    },
+    location: LOCATIONS.newCairo,
+    year: both("2023"),
+    status: STATUS.completed,
+    client: {
+      en: "Electronics Factory / Electronic Industries and Production Lines Sector",
+      ar: "مصنع الإلكترونيات / قطاع الصناعات الإلكترونية وخطوط الإنتاج",
+    },
+    area: 2800,
+    duration: { en: "7 months", ar: "7 أشهر" },
+    images: galleryOf("electronics-factory-facades-first-settlement-cairo", 5), // TODO: set the real image count
+  },
+  {
+    id: "project-51",
+    slug: "marine-fishing-building-port-said",
+    typeKey: "buildings",
+    sectionKey: "lines",
+    title: {
+      en: "Marine Fishing Building - Port Said",
+      ar: "إنشاء مبنى الصيد البحري بمحافظة بورسعيد",
+    },
+    sector: SECTORS.industrial,
+    section: {
+      en: "Production Lines",
+      ar: "خطوط إنتاج",
+    },
+    location: LOCATIONS.portSaid,
+    year: both("2023"),
+    status: STATUS.completed,
+    client: {
+      en: "Marine Fishing Sector / Marine Facilities and Ports, Port Said",
+      ar: "قطاع الصيد البحري / المنشآت والمرافئ البحرية ببورسعيد",
+    },
+    area: 450,
+    duration: { en: "4 months", ar: "4 أشهر" },
+    images: galleryOf("marine-fishing-building-port-said", 21), // TODO: set the real image count
   },
 ];
 

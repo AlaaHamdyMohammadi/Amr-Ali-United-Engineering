@@ -49,6 +49,8 @@ import { healthUnitsComplexStructureGiza } from "./project-twenty-six";
 import { smartLightingControlApartmentMokattamCairo } from "./project-twenty-three";
 import { landscapePoolsLaVistaCompoundCairo } from "./project-twenty-two";
 import { shrimpFishingBuilding } from "./project-two";
+import { electronicsFactoryFacadesFirstSettlement } from "./project-fivty";
+import { marineFishingBuildingPortSaid } from "./project-fivty-one";
 
 export * from "./projects";
 
@@ -102,6 +104,8 @@ export const projects: ProjectItem[] = [
   fishFarmFoundationsPortSaid,
   alfarouqiaFactoryWarehouseHangar,
   marineIndustriesMetalBuildingPortSaid,
+  electronicsFactoryFacadesFirstSettlement,
+  marineFishingBuildingPortSaid,
 ];
 
 /**
