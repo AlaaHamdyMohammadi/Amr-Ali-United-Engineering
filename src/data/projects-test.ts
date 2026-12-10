@@ -1379,6 +1379,87 @@ export const projects: ProjectItem[] = [
     duration: { en: "4 months", ar: "4 أشهر" },
     images: galleryOf("marine-fishing-building-port-said", 21), // TODO: set the real image count
   },
+  {
+    id: "project-52",
+    slug: "future-building-metal-facade-foundations-new-cairo",
+    typeKey: "buildings",
+    sectionKey: "infrastructure",
+    title: {
+      en: "Future Building Metal Facade Foundations - New Cairo",
+      ar: "تنفيذ الأساسات المعدنية لواجهات مبنى المستقبل بالقاهرة الجديدة",
+    },
+    sector: SECTORS.industrial,
+    section: {
+      en: "Logistics Infrastructure",
+      ar: "بنية تحتية لوجستية",
+    },
+    location: LOCATIONS.newCairo,
+    year: both("2020"),
+    status: STATUS.completed,
+    client: {
+      en: "Future Building / Logistics Facilities and Infrastructure Sector, New Cairo",
+      ar: "مبنى المستقبل / قطاع المنشآت والبنية التحتية اللوجستية بالقاهرة الجديدة",
+    },
+    area: 4200,
+    duration: { en: "9 months", ar: "9 أشهر" },
+    images: galleryOf("future-building-metal-facade-foundations-new-cairo", 5), // TODO: set the real image count
+  },
+  {
+    id: "project-53",
+    slug: "fish-wealth-building-facades-fifth-settlement-cairo",
+    typeKey: "buildings",
+    sectionKey: "infrastructure",
+    title: {
+      en: "Fish Wealth Building Facade Development – Fifth Settlement",
+      ar: "تطوير واجهات مبنى الثروة السمكية – التجمع الخامس",
+    },
+    sector: SECTORS.industrial,
+    section: {
+      en: "Logistics Infrastructure",
+      ar: "بنية تحتية لوجستية",
+    },
+    location: LOCATIONS.newCairo,
+    year: both("2022"),
+    status: STATUS.completed,
+    client: {
+      en: "Lake Protection and Development Authority – Government and Logistics Facilities Sector",
+      ar: "جهاز حماية وتنمية البحيرات والثروة السمكية – قطاع المنشآت الحكومية واللوجستية",
+    },
+    area: 3200,
+    duration: {
+      en: "6 months",
+      ar: "6 أشهر",
+    },
+    images: galleryOf("fish-wealth-building-facades-fifth-settlement-cairo", 4),
+  },
+  {
+    id: "project-54",
+    slug: "german-school-fence-concrete-foundations-cairo",
+    typeKey: "buildings",
+    sectionKey: "infrastructure",
+    title: {
+      en: "German School Fence Foundations and Concrete Works – Cairo",
+      ar: "أساسات وخرسانات سور المدرسة الألمانية – القاهرة",
+    },
+    sector: SECTORS.industrial,
+    section: {
+      en: "Logistics Infrastructure",
+      ar: "بنية تحتية لوجستية",
+    },
+    location: LOCATIONS.cairo,
+    year: both("2023"),
+    status: STATUS.completed,
+    client: {
+      en: "German School – Educational Facilities and Infrastructure Sector, Cairo",
+      ar: "المدرسة الألمانية – قطاع المنشآت التعليمية والبنية التحتية بالقاهرة",
+    },
+    area: 2400,
+    duration: {
+      en: "7 months",
+      ar: "7 أشهر",
+    },
+    images: galleryOf("german-school-fence-concrete-foundations-cairo", 10),
+  },
 ];
 
 export type FilterKey = "sector" | "section" | "location" | "year" | "status";

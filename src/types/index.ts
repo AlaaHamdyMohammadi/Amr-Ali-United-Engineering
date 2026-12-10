@@ -51,6 +51,9 @@ import { landscapePoolsLaVistaCompoundCairo } from "./project-twenty-two";
 import { shrimpFishingBuilding } from "./project-two";
 import { electronicsFactoryFacadesFirstSettlement } from "./project-fivty";
 import { marineFishingBuildingPortSaid } from "./project-fivty-one";
+import { futureBuildingMetalFacadeFoundations } from "./project-fivty-two";
+import { fishWealthBuildingFacadesFifthSettlement } from "./project-fivty-three";
+import { germanSchoolFenceConcreteFoundations } from "./project-fivty-four";
 
 export * from "./projects";
 
@@ -106,6 +109,9 @@ export const projects: ProjectItem[] = [
   marineIndustriesMetalBuildingPortSaid,
   electronicsFactoryFacadesFirstSettlement,
   marineFishingBuildingPortSaid,
+  futureBuildingMetalFacadeFoundations,
+  fishWealthBuildingFacadesFifthSettlement,
+  germanSchoolFenceConcreteFoundations,
 ];
 
 /**
