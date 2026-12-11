@@ -147,7 +147,7 @@ export const projects: ProjectItem[] = [
     id: "project-1",
     slug: "fish-farm-foundations-port-said",
     typeKey: "buildings",
-    sectionKey: "lines",
+    sectionKey: "infrastructure",
     title: {
       en: "Fish Farm Foundations",
       ar: "أساسات مزارع سمكية",
@@ -169,7 +169,7 @@ export const projects: ProjectItem[] = [
     id: "project-2",
     slug: "shrimp-fishing-building-port-said",
     typeKey: "buildings",
-    sectionKey: "workspaces",
+    sectionKey: "offices",
     title: {
       en: "Shrimp Fishing Building Finishing",
       ar: "تشطيب مبنى لصيد جمبري / صيد البحر",
@@ -191,7 +191,7 @@ export const projects: ProjectItem[] = [
     id: "project-3",
     slug: "dice-clothing-stores-alexandria",
     typeKey: "interiors",
-    sectionKey: "commercial",
+    sectionKey: "workspaces",
     title: {
       en: "Dice Ready-to-Wear Stores",
       ar: "متاجر شركة دايس للملابس الجاهزة",
@@ -213,7 +213,7 @@ export const projects: ProjectItem[] = [
     id: "project-4",
     slug: "healthy-pharmacies-cairo",
     typeKey: "interiors",
-    sectionKey: "premium",
+    sectionKey: "commercial",
     title: {
       en: "Healthy Pharmacies",
       ar: "إنشاء صيدليات هيلثي",
@@ -282,15 +282,15 @@ export const projects: ProjectItem[] = [
     id: "project-7",
     slug: "border-guard-buildings-port-said",
     typeKey: "apartments",
-    sectionKey: "residentialFinishing",
+    sectionKey: "workspaces",
     title: {
       en: "Border Guard Buildings",
       ar: "إنشاءات وتجهيزات مباني حرس الحدود",
     },
-    sector: SECTORS.residential,
+    sector: SECTORS.commercial,
     section: {
       en: "Integrated Residential Finishing / Service Buildings",
-      ar: "تشطيبات وتجهيزات سكنية متكاملة / مبانٍ خدمية",
+      ar: "تشطيبات سكنية متكاملة",
     },
     location: LOCATIONS.portSaid,
     year: both("2020"),
@@ -303,7 +303,8 @@ export const projects: ProjectItem[] = [
   {
     id: "project-8",
     slug: "apartment-renovation-alashgar-6th-october",
-    typeKey: "apartments",
+    typeKey: "interiors",
+    sectionKey: "residentialFinishing",
     title: {
       en: "Apartment Renovation & Finishing - Al Ashgar District",
       ar: "ترميم وتشطيب شقة سكنية بحي الأشجار",
@@ -311,7 +312,7 @@ export const projects: ProjectItem[] = [
     sector: SECTORS.residential,
     section: {
       en: "Integrated Renovation & Fit-Out",
-      ar: "تشطيبات وتجديدات معمارية متكاملة",
+      ar: "تشطيبات سكنية متكاملة",
     },
     location: LOCATIONS.alAshgar,
     year: both("2025"), // PLACEHOLDER: the year was not in your data, replace with the real one
@@ -325,6 +326,7 @@ export const projects: ProjectItem[] = [
     id: "project-9",
     slug: "duplex-fit-out-5th-settlement",
     typeKey: "apartments",
+    sectionKey: "residentialUnits",
     title: {
       en: "Duplex Apartment Finishing - 5th Settlement",
       ar: "تشطيب وتجهيز شقة دوبلكس بالتجمع الخامس",
@@ -332,7 +334,7 @@ export const projects: ProjectItem[] = [
     sector: SECTORS.residential,
     section: {
       en: "Luxury Duplex Fit-Out & Concealed A/C",
-      ar: "تشطيبات فاخرة وتكييف مخفي",
+      ar: "فلل ووحدات سكنية مخصصة",
     },
     location: LOCATIONS.fifthSettlement,
     year: both("2022"), // PLACEHOLDER: replace with the real year
@@ -346,6 +348,7 @@ export const projects: ProjectItem[] = [
     id: "project-10",
     slug: "apartment-renovation-maadi-tower",
     typeKey: "apartments",
+    sectionKey: "residentialFinishing",
     title: {
       en: "Apartment Renovation - Residential Tower, Maadi",
       ar: "تجديد وتعديل معماري لشقة ببرج سكني بالمعادي",
@@ -367,6 +370,7 @@ export const projects: ProjectItem[] = [
     id: "project-11",
     slug: "apartment-upgrade-sheikh-zayed",
     typeKey: "apartments",
+    sectionKey: "homeSystems",
     title: {
       en: "Apartment Upgrade & Fit-Out - Sheikh Zayed",
       ar: "ترقية وتجهيز شقة سكنية بالشيخ زايد",
@@ -388,6 +392,7 @@ export const projects: ProjectItem[] = [
     id: "project-12",
     slug: "porcelain-flooring-fit-out-heliopolis",
     typeKey: "apartments",
+    sectionKey: "residentialFinishing",
     title: {
       en: "Porcelain Flooring & Decor Fit-Out - Heliopolis",
       ar: "تشطيب أرضيات بورسلين وديكور شقة بمصر الجديدة",
@@ -409,6 +414,7 @@ export const projects: ProjectItem[] = [
     id: "project-13",
     slug: "apartment-structural-repair-nasr-city",
     typeKey: "apartments",
+    sectionKey: "residentialUnits",
     title: {
       en: "Structural Repair & Apartment Finishing - Nasr City",
       ar: "معالجة إنشائية وتشطيب شقة سكنية بمدينة نصر",
@@ -430,7 +436,7 @@ export const projects: ProjectItem[] = [
     id: "project-14",
     slug: "apartment-ceiling-window-sealing-shorouk",
     typeKey: "apartments",
-    sectionKey: "lines",
+    sectionKey: "luxuryComplexes",
     title: {
       en: "Ceiling Leveling & Window Sealing - Al Shorouk",
       ar: "ضبط المناسيب وعزل النوافذ لشقة بالشروق",
