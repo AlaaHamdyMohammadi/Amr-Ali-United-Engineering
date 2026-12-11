@@ -1,6 +1,6 @@
 {
   "title": "Services",
-  "generalContracting": "General Contracting",
+  "generalContracting": "Public Works Contracting",
   "generalSupplies": "General Supplies",
   "integratedFinishing": "Integrated Finishing",
   "residentialFinishing": "Residential Finishing",
@@ -10,7 +10,7 @@
   "curtainWallsGlassFacades": "Curtain Walls & Glass Facades",
   "generalContractingTab": {
     "hero": {
-      "title": "General Contracting",
+      "title": "Public Works Contracting",
       "body1": "Amr Ali For Contracting & General Trading provides general contracting services for residential, commercial, administrative and industrial projects, through integrated solutions that cover every stage of construction, from site preparation and structural works to finishing and final handover.",
       "body2": "We deliver projects through careful planning, coordination between engineering disciplines, and close follow-up of each stage of work, while adhering to the approved drawings, technical specifications and the agreed schedule.",
       "scopeTitle": "Scope of Work",

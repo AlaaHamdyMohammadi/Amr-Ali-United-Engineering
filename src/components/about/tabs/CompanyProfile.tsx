@@ -174,7 +174,7 @@ export default function CompanyProfile() {
             className="grid grid-cols-1 sm:grid-cols-2 gap-4"
             variants={containerVariants}
           >
-            {[`sectorSection.p3`, `sectorSection.p2`, `sectorSection.p3`].map(
+            {[`sectorSection.p1`, `sectorSection.p2`, `sectorSection.p3`].map(
               (key, i) => (
                 <motion.div
                   key={i}
