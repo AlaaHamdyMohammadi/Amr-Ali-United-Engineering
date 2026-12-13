@@ -3,6 +3,7 @@
 import { ArrowRight } from "lucide-react";
 import { motion, type Variants } from "motion/react";
 import { useLocale } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
 const headingVariants: Variants = {
   hidden: { opacity: 0, y: 20 },
@@ -79,13 +80,13 @@ export default function SectorsGrid({
             />
 
             <span className="text-2xl font-bold text-navy-750">{label}</span>
-            <a
+            <Link
               href={`/projects?section=${key}`}
               className="flex shrink-0 items-center gap-1.5 font-semibold text-clay-600 self-end"
             >
               {seeProjects}
               <ArrowRight size={16} className={isRtl ? "rotate-180" : ""} />
-            </a>
+            </Link>
           </motion.div>
         ))}
       </motion.div>

@@ -5,10 +5,10 @@ import { useTranslations } from "next-intl";
 import CountUp from "../TextAnimations/CountUpText";
 
 const rows = [
-  { key: "clients" as const, statisticNumber: 165.489, icon: "+" },
+  { key: "clients" as const, statisticNumber: 345, icon: "+" },
   { key: "rate" as const, statisticNumber: 98, icon: "%" },
-  { key: "infra" as const, statisticNumber: 254, icon: "+" },
-  { key: "awards" as const, statisticNumber: 560, icon: "" },
+  { key: "infra" as const, statisticNumber: 184, icon: "+" },
+  { key: "awards" as const, statisticNumber: 13, icon: "" },
 ];
 
 const container: Variants = {
