@@ -1471,20 +1471,31 @@ export const projects: ProjectItem[] = [
 export type FilterKey = "sector" | "section" | "location" | "year" | "status";
 // export type FilterKey = "sector" | "location" | "year" | "status";
 
+export type FilterScope = { sector?: string; section?: string };
+
 export function sectorIdFromValue(value: string): SectorId | undefined {
   return SECTOR_IDS.find((id) => SECTORS[id].en === value);
 }
 
-/**
- * Unique filter options for a field. `value` is always the English string
- * (stable across languages), `label` is shown in the current locale.
- */
 // Order the sector dropdown follows the order SECTORS is defined in
 const SECTOR_ORDER = Object.values(SECTORS).map((s) => s.en);
 
-export function getFilterOptions(key: FilterKey, locale: Locale) {
+/**
+ * Unique filter options for a field. `value` is always the English string
+ * (stable across languages), `label` is shown in the current locale.
+ * `scope` narrows the projects the options come from, so e.g. only the
+ * locations/years that exist inside the chosen sector/section are listed.
+ */
+export function getFilterOptions(
+  key: FilterKey,
+  locale: Locale,
+  scope: FilterScope = {},
+) {
   const seen = new Map<string, string>();
   for (const p of projects) {
+    if (scope.sector && p.sector.en !== scope.sector) continue;
+    if (scope.section && p.sectionKey !== scope.section) continue;
+
     const v = p[key];
     if (!seen.has(v.en)) seen.set(v.en, v[locale]);
   }
@@ -1498,7 +1509,7 @@ export function getFilterOptions(key: FilterKey, locale: Locale) {
   }
 
   if (key === "year") {
-    // newest first (it's currently 2024, 2020, 2022, 2025, which is scrambled too)
+    // newest first
     return options.sort((a, b) => Number(b.value) - Number(a.value));
   }
 

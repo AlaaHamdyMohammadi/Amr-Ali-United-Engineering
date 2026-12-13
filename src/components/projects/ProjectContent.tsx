@@ -63,6 +63,20 @@ const cardVariantsRight: Variants = {
   exit: { opacity: 0, x: 40, transition: { duration: 0.25, ease: "easeIn" } },
 };
 
+// Remove location/year/status values that don't exist in the new
+// sector/section scope, so a stale selection can't hide every project.
+function prune(next: Filters): Filters {
+  const scope = { sector: next.sector, section: next.section };
+  const out = { ...next };
+  for (const k of OTHER_FILTERS) {
+    const stillValid = getFilterOptions(k, "en", scope).some(
+      (o) => o.value === out[k],
+    );
+    if (out[k] && !stillValid) delete out[k];
+  }
+  return out;
+}
+
 export default function ProjectContent() {
   const t = useTranslations("projects");
   const ts = useTranslations("sectors");
@@ -84,15 +98,23 @@ export default function ProjectContent() {
   });
   const [page, setPage] = useState(1);
 
+  // Sector list is never narrowed. Location / year / status only list
+  // values that exist inside the chosen sector (and section).
   const options = useMemo(
     () =>
       Object.fromEntries(
         (["sector", ...OTHER_FILTERS] as FilterKey[]).map((k) => [
           k,
-          getFilterOptions(k, locale),
+          getFilterOptions(
+            k,
+            locale,
+            k === "sector"
+              ? {}
+              : { sector: filters.sector, section: filters.section },
+          ),
         ]),
       ) as Record<FilterKey, { value: string; label: string }[]>,
-    [locale],
+    [locale, filters.sector, filters.section],
   );
 
   // Section options depend on the chosen sector. With no sector chosen,
@@ -135,18 +157,20 @@ export default function ProjectContent() {
       if (next.section && id && sectorIdOfSection(next.section) !== id) {
         delete next.section;
       }
-      return next;
+      return prune(next);
     });
     setPage(1);
   }
 
   function changeSection(value?: SectionKey) {
-    setFilters((prev) => ({
-      ...prev,
-      section: value,
-      // picking a section also picks its sector, so the dropdowns stay in sync
-      ...(value ? { sector: SECTORS[sectorIdOfSection(value)].en } : {}),
-    }));
+    setFilters((prev) =>
+      prune({
+        ...prev,
+        section: value,
+        // picking a section also picks its sector, so the dropdowns stay in sync
+        ...(value ? { sector: SECTORS[sectorIdOfSection(value)].en } : {}),
+      }),
+    );
     setPage(1);
   }
 
@@ -297,6 +321,7 @@ export default function ProjectContent() {
             </motion.div>
           )}
         </AnimatePresence>
+
         {filtered.length > PAGE_SIZE && (
           <ConfigProvider direction={locale === "ar" ? "rtl" : "ltr"}>
             <Pagination
