@@ -25,7 +25,7 @@ export const diceClothingStores: ProjectItem = {
 
   description: {
     en: "Turnkey construction, commercial fit-out and complete interior and exterior finishing of a Dice Ready-to-Wear store in Alexandria. The 470 m² space was turned into an upscale showroom matching the brand's visual identity in a record 60 days, focusing on repairing the existing structure affected by sea proximity and using materials that resist the high coastal humidity so the finish lasts and the shopping experience stays excellent.",
-    ar: "مشروع تنفيذ أعمال الإنشاءات والتجهيزات التجارية والتشطيبات المتكاملة (الداخلية والخارجية) لمتجر شركة «دايس للملابس الجاهزة» في مدينة الإسكندرية. تضمن نطاق العمل تحويل المساحة البالغة 470 م² إلى صالة عرض تجارية راقية ومتوافقة مع الهوية البصرية للعلامة التجارية خلال فترة قياسية مدتها 60 يوماً فقط. ركّز المشروع على معالجة وترميم البنية القائمة المتأثرة بقربها من البحر، واستخدام خامات مقاومة للرطوبة الساحلية العالية لضمان ديمومة التشطيب وجودة تجربة التسوق.",
+    ar: "مشروع تنفيذ أعمال الانشاءات والتجهيزات التجارية والتشطيبات المتكاملة (الداخلية والخارجية) لمتجر شركة «دايس للملابس الجاهزة» في مدينة الإسكندرية. تضمن نطاق العمل تحويل المساحة البالغة 470 م² إلى صالة عرض تجارية راقية ومتوافقة مع الهوية البصرية للعلامة التجارية خلال فترة قياسية مدتها 60 يوماً فقط. ركّز المشروع على معالجة وترميم البنية القائمة المتأثرة بقربها من البحر، واستخدام خامات مقاومة للرطوبة الساحلية العالية لضمان ديمومة التشطيب وجودة تجربة التسوق.",
   },
 
   materials: {

@@ -8,7 +8,7 @@ export const adminRoomsFaroukMallCairo: ProjectItem = {
   slug,
   title: {
     en: "Building Works for Administrative Rooms in the Farouk Commercial Mall Hall - Cairo Governorate",
-    ar: "إنشاءات مباني لغرف إدارية بصالة مول الفاروق التجاري بمحافظة القاهرة",
+    ar: "انشاءات مباني لغرف إدارية بصالة مول الفاروق التجاري بمحافظة القاهرة",
   },
   sector: SECTORS.commercial, // TODO: check the key for the commercial and administrative sector in shared.ts
   section: {

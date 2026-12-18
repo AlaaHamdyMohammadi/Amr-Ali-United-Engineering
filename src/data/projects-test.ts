@@ -45,10 +45,10 @@ function galleryOf(slug: string, count: number, ext = "jpg"): string[] {
 }
 
 export const SECTORS = {
-  residential: { en: "Residential Development", ar: "إنشاءات سكنية" },
+  residential: { en: "Residential Development", ar: "انشاءات سكنية" },
   commercial: {
     en: "Commercial & Administrative",
-    ar: "إنشاءات تجارية وإدارية",
+    ar: "انشاءات تجارية وإدارية",
   },
   industrial: { en: "Industrial & Logistics", ar: "صناعي ولوجستي" },
 } satisfies Record<string, Localized>;
@@ -285,7 +285,7 @@ export const projects: ProjectItem[] = [
     sectionKey: "workspaces",
     title: {
       en: "Border Guard Buildings",
-      ar: "إنشاءات وتجهيزات مباني حرس الحدود",
+      ar: "انشاءات وتجهيزات مباني حرس الحدود",
     },
     sector: SECTORS.commercial,
     section: {
@@ -712,7 +712,7 @@ export const projects: ProjectItem[] = [
     sectionKey: "offices", // TODO: use your key for offices and administrative headquarters
     title: {
       en: "Building Construction for a Health Units Complex - Giza Governorate",
-      ar: "إنشاءات مباني لمجمع وحدات صحية بمحافظة الجيزة",
+      ar: "انشاءات مباني لمجمع وحدات صحية بمحافظة الجيزة",
     },
     sector: SECTORS.commercial, // TODO: check the key in shared.ts
     section: {
@@ -765,7 +765,7 @@ export const projects: ProjectItem[] = [
     sectionKey: "offices", // TODO: use the same key as projects 26 and 27
     title: {
       en: "Building Works for Administrative Rooms in the Farouk Commercial Mall Hall - Cairo Governorate",
-      ar: "إنشاءات مباني لغرف إدارية بصالة مول الفاروق التجاري بمحافظة القاهرة",
+      ar: "انشاءات مباني لغرف إدارية بصالة مول الفاروق التجاري بمحافظة القاهرة",
     },
     sector: SECTORS.commercial, // TODO: check the key in shared.ts
     section: {
@@ -1317,7 +1317,7 @@ export const projects: ProjectItem[] = [
     sectionKey: "factories",
     title: {
       en: "Marine Industries Metal Building - Port Said",
-      ar: "إنشاء مبنى إنشاءات معدنية للصناعات البحرية ببورسعيد",
+      ar: "إنشاء مبنى انشاءات معدنية للصناعات البحرية ببورسعيد",
     },
     sector: SECTORS.industrial,
     section: {

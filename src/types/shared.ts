@@ -4,9 +4,9 @@ export const SECTORS = {
   industrial: { en: "Industrial & Logistics", ar: "صناعي ولوجستي" },
   commercial: {
     en: "Commercial & Administrative",
-    ar: "إنشاءات تجارية وإدارية",
+    ar: "انشاءات تجارية وإدارية",
   },
-  residential: { en: "Residential Development", ar: "إنشاءات سكنية" },
+  residential: { en: "Residential Development", ar: "انشاءات سكنية" },
 } satisfies Record<string, Localized>;
 
 export const LOCATIONS = {

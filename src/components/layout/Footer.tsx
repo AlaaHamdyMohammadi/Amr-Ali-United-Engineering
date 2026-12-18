@@ -4,9 +4,9 @@ import LogoImg from "@/assets/amrAliLogo.png";
 import facebook from "@/assets/facebook.svg";
 import instegram from "@/assets/instegram.svg";
 import linkedin from "@/assets/linkedin.svg";
-import twitter from "@/assets/twitter.svg";
 import youtube from "@/assets/youtube.svg";
 import tiktok from "@/assets/tiktok.svg";
+import { useRouter } from "@/i18n/navigation"; // locale-aware router (see note below)
 import { useLocale, useTranslations } from "next-intl";
 import Image from "next/image";
 import GradientText from "../TextAnimations/GradientText";
@@ -18,7 +18,6 @@ const socialLinks = [
     icon: facebook,
     href: "https://www.facebook.com/share/1GxwcZeFst/",
   },
-  { key: "twitter", icon: twitter, href: "#" },
   {
     key: "linkedin",
     icon: linkedin,
@@ -29,7 +28,11 @@ const socialLinks = [
     icon: tiktok,
     href: "https://www.tiktok.com/@amrali.for.contra0?_r=1&_t=ZS-9AH4OAjHSAn",
   },
-  { key: "instagram", icon: instegram, href: "#" },
+  {
+    key: "instagram",
+    icon: instegram,
+    href: "https://www.instagram.com/eng.amrali?lqvp=YnozMTJlaHYwOTN2",
+  },
   {
     key: "youtube",
     icon: youtube,
@@ -37,9 +40,12 @@ const socialLinks = [
   },
 ];
 
+const sectorKeys = ["residential", "commercial", "industrial"] as const;
+
 export default function Footer() {
   const t = useTranslations("footer");
   const locale = useLocale();
+  const router = useRouter();
 
   const WHATSAPP_NUMBER = "201500092233";
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
@@ -68,15 +74,19 @@ export default function Footer() {
               {t("servicesTitle")}
             </GradientText>
             <ul className="flex flex-col gap-4 font-medium text-black">
-              <li className="hover:text-clay-600 hover:cursor-pointer">
-                {t("services.residential")}
-              </li>
-              <li className="hover:text-clay-600 hover:cursor-pointer">
-                {t("services.commercial")}
-              </li>
-              <li className="hover:text-clay-600 hover:cursor-pointer">
-                {t("services.industrial")}
-              </li>
+              {sectorKeys.map((key) => (
+                <li key={key}>
+                  <button
+                    type="button"
+                    className="text-start hover:text-clay-600 hover:cursor-pointer"
+                    onClick={() => {
+                      router.push(`/sectors/${key}`);
+                    }}
+                  >
+                    {t(`services.${key}`)}
+                  </button>
+                </li>
+              ))}
             </ul>
           </div>
 

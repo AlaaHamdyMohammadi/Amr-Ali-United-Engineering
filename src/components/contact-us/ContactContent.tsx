@@ -10,7 +10,7 @@ import MainButton from "../ui/MainButton";
 
 const EMAILS = ["info@amr-ali.com"];
 const PHONES = ["+201500092233", "+201151449669"];
-const MESSAGE_MAX = 50;
+const MESSAGE_MAX = 10000;
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 interface ContactFormValues {

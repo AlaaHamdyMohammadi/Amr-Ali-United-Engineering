@@ -6,12 +6,12 @@ const slug = "marine-industries-metal-building-port-said";
 export const marineIndustriesMetalBuildingPortSaid: ProjectItem = {
   id: "project-49", // TODO: make sure this id is not already used
   slug,
-//   typeKey: "buildings",
-//   sectionKey: "factories",
+  //   typeKey: "buildings",
+  //   sectionKey: "factories",
 
   title: {
     en: "Marine Industries Metal Building - Port Said",
-    ar: "إنشاء مبنى إنشاءات معدنية للصناعات البحرية ببورسعيد",
+    ar: "إنشاء مبنى انشاءات معدنية للصناعات البحرية ببورسعيد",
   },
   sector: SECTORS.industrial,
   section: {
@@ -30,7 +30,7 @@ export const marineIndustriesMetalBuildingPortSaid: ProjectItem = {
 
   description: {
     en: "A complete project to build, fit out and develop a metal-construction building for marine industries in Port Said in 2022, on a coastal site facing the water, the marine quay and the surrounding coastal facilities. Execution relied on erecting the interior and exterior walls and partitions from insulated, vertically ribbed metal panels, and running pipes, cables, flexible colored hoses and electrical wires through carefully planned openings in the walls and ceilings, then laying the sand, mortar and ceramic layers for the floors, rooms and bathrooms and fitting the skirting. The work also covered lining the interior ceilings with reflective silver thermal insulation, fixing strips and metal rails, installing the square suspended-ceiling grids and flat lighting units and testing the lighting and wiring, preparing the window and interior and exterior door openings, running the green and drainage pipes inside and out and fitting the sanitary ware, toilet, floor drains and bidet sprays, through to final cleaning and finishing in an open marine environment.",
-    ar: "مشروع متكامل لإنشاء وتجهيز وتطوير مبنى إنشاءات معدنية مخصص للصناعات البحرية بمحافظة بورسعيد عام 2022، في موقع ساحلي مباشر مطل على المياه والرصيف البحري والمنشآت الساحلية المحيطة. اعتمد التنفيذ على إقامة الحوائط والقواطع الداخلية والخارجية من الألواح المعدنية المعزولة ذات التضليع الرأسي وتفريغ وتمرير المواسير والكابلات والخراطيم المرنة والملونة والأسلاك الكهربائية عبر فتحات مدروسة في الحوائط والأسقف، ثم تنفيذ طبقات الرمل والمونة والسيراميك للأرضيات والغرف والدورات الصحية وتركيب الوزرات. كما شمل العمل معالجة وتبطين الأسقف الداخلية بطبقات عزل حراري عاكسة فضية وشرائط تثبيت وقضبان معدنية، وتركيب شبكات الأسقف المعلقة المربعة ووحدات الإنارة المسطحة المضيئة واختبار الإضاءة والأسلاك، وتجهيز فتحات النوافذ والأبواب الداخلية والخارجية وتمديد المواسير الخضراء والصرف الخارجية والداخلية وتركيب الأدوات الصحية والمرحاض والصفايات والشطافات وصولاً إلى النظافة والتشطيب النهائي في بيئة بحرية مفتوحة.",
+    ar: "مشروع متكامل لإنشاء وتجهيز وتطوير مبنى انشاءات معدنية مخصص للصناعات البحرية بمحافظة بورسعيد عام 2022، في موقع ساحلي مباشر مطل على المياه والرصيف البحري والمنشآت الساحلية المحيطة. اعتمد التنفيذ على إقامة الحوائط والقواطع الداخلية والخارجية من الألواح المعدنية المعزولة ذات التضليع الرأسي وتفريغ وتمرير المواسير والكابلات والخراطيم المرنة والملونة والأسلاك الكهربائية عبر فتحات مدروسة في الحوائط والأسقف، ثم تنفيذ طبقات الرمل والمونة والسيراميك للأرضيات والغرف والدورات الصحية وتركيب الوزرات. كما شمل العمل معالجة وتبطين الأسقف الداخلية بطبقات عزل حراري عاكسة فضية وشرائط تثبيت وقضبان معدنية، وتركيب شبكات الأسقف المعلقة المربعة ووحدات الإنارة المسطحة المضيئة واختبار الإضاءة والأسلاك، وتجهيز فتحات النوافذ والأبواب الداخلية والخارجية وتمديد المواسير الخضراء والصرف الخارجية والداخلية وتركيب الأدوات الصحية والمرحاض والصفايات والشطافات وصولاً إلى النظافة والتشطيب النهائي في بيئة بحرية مفتوحة.",
   },
 
   materials: {
@@ -153,7 +153,8 @@ export const marineIndustriesMetalBuildingPortSaid: ProjectItem = {
         ],
       },
       {
-        title: "المرحلة الثالثة: الاستكمال، التنظيف، الاختبار، والتسليم النهائي",
+        title:
+          "المرحلة الثالثة: الاستكمال، التنظيف، الاختبار، والتسليم النهائي",
         points: [
           "استكمال إغلاق بلاطات الأسقف المعلقة والفتحات وتأمين نقاط التوصيل والواجهات الخارجية والمداخل والممرات المطلة على البحر.",
           "إزالة المخلفات وبقايا المونة والأتربة وتنظيف الأرضيات والسيراميك والأسطح ومراجعة جاهزية المبنى للتشغيل في الصناعات البحرية.",

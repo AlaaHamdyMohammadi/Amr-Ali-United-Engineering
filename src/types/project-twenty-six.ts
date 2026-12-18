@@ -8,7 +8,7 @@ export const healthUnitsComplexStructureGiza: ProjectItem = {
   slug,
   title: {
     en: "Building Construction for a Health Units Complex - Giza Governorate",
-    ar: "إنشاءات مباني لمجمع وحدات صحية بمحافظة الجيزة",
+    ar: "انشاءات مباني لمجمع وحدات صحية بمحافظة الجيزة",
   },
   sector: SECTORS.commercial, // TODO: check the key for the commercial and administrative sector in shared.ts
   section: {

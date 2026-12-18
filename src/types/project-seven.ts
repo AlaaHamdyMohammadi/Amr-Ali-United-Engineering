@@ -9,7 +9,7 @@ export const borderGuardBuildings: ProjectItem = {
 
   title: {
     en: "Border Guard Buildings",
-    ar: "إنشاءات وتجهيزات مباني حرس الحدود",
+    ar: "انشاءات وتجهيزات مباني حرس الحدود",
   },
   sector: SECTORS.residential,
   section: {
@@ -25,7 +25,7 @@ export const borderGuardBuildings: ProjectItem = {
 
   description: {
     en: "Construction, fit-out and complete residential finishing of Border Guard buildings in Port Said, over a total of 720 m². The scope included casting and building the concrete structures, preparing all residential areas, and executing complete interior and exterior finishes resistant to harsh coastal and environmental conditions, to give the buildings maximum durability and efficiency in serving Border Guard personnel over 14 months.",
-    ar: "مشروع تنفيذ أعمال الإنشاءات والتجهيزات والتشطيبات السكنية المتكاملة لمباني حرس الحدود في بورسعيد بمساحة إجمالية تبلغ 720 م². تضمن نطاق الأعمال صب وتشييد الهياكل الخرسانية، وتأسيس وتأهيل كافة المسطحات السكنية، وتنفيذ تشطيبات داخلية وخارجية متكاملة ومقاومة للظروف البيئية والساحلية الصعبة لضمان أعلى مستويات المتانة والكفاءة للمباني لخدمة أفراد حرس الحدود على مدار 14 شهراً.",
+    ar: "مشروع تنفيذ أعمال الانشاءات والتجهيزات والتشطيبات السكنية المتكاملة لمباني حرس الحدود في بورسعيد بمساحة إجمالية تبلغ 720 م². تضمن نطاق الأعمال صب وتشييد الهياكل الخرسانية، وتأسيس وتأهيل كافة المسطحات السكنية، وتنفيذ تشطيبات داخلية وخارجية متكاملة ومقاومة للظروف البيئية والساحلية الصعبة لضمان أعلى مستويات المتانة والكفاءة للمباني لخدمة أفراد حرس الحدود على مدار 14 شهراً.",
   },
 
   materials: {
