@@ -31,7 +31,7 @@ const socialLinks = [
   {
     key: "instagram",
     icon: instegram,
-    href: "https://www.instagram.com/eng.amrali?lqvp=YnozMTJlaHYwOTN2",
+    href: "https://www.instagram.com/eng.amrali",
   },
   {
     key: "youtube",
