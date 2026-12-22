@@ -9,7 +9,7 @@ import enUS from "antd/locale/en_US";
 import type { Metadata } from "next";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages } from "next-intl/server";
-import { Cairo, Public_Sans } from "next/font/google";
+// import { Cairo, Public_Sans } from "next/font/google";
 import localFont from "next/font/local";
 import { notFound } from "next/navigation";
 import "../globals.css";
@@ -51,43 +51,103 @@ const ClashDisplay = localFont({
   display: "swap",
 });
 
-const ElMessiri = localFont({
+// const ElMessiri = localFont({
+//   src: [
+//     {
+//       path: "../../fonts/ArbFONTS-ElMessiri-Regular-1.ttf",
+//       weight: "400",
+//       style: "normal",
+//     },
+//     {
+//       path: "../../fonts/ArbFONTS-ElMessiri-Medium-1.ttf",
+//       weight: "500",
+//       style: "normal",
+//     },
+//     {
+//       path: "../../fonts/ArbFONTS-ElMessiri-SemiBold-1.ttf",
+//       weight: "600",
+//       style: "normal",
+//     },
+//     {
+//       path: "../../fonts/ArbFONTS-ElMessiri-Bold-1.ttf",
+//       weight: "700",
+//       style: "normal",
+//     },
+//   ],
+//   variable: "--font-el-messiri",
+//   display: "swap",
+// })
+
+const CairoFont = localFont({
   src: [
     {
-      path: "../../fonts/ArbFONTS-ElMessiri-Regular-1.ttf",
+      path: "../../fonts/Cairo-Light.ttf",
+      weight: "300",
+      style: "normal",
+    },
+    {
+      path: "../../fonts/Cairo-Regular.ttf",
       weight: "400",
       style: "normal",
     },
     {
-      path: "../../fonts/ArbFONTS-ElMessiri-Medium-1.ttf",
+      path: "../../fonts/Cairo-Medium.ttf",
       weight: "500",
       style: "normal",
     },
     {
-      path: "../../fonts/ArbFONTS-ElMessiri-SemiBold-1.ttf",
+      path: "../../fonts/Cairo-SemiBold.ttf",
       weight: "600",
       style: "normal",
     },
     {
-      path: "../../fonts/ArbFONTS-ElMessiri-Bold-1.ttf",
+      path: "../../fonts/Cairo-Bold.ttf",
       weight: "700",
       style: "normal",
     },
+    {
+      path: "../../fonts/Cairo-ExtraLight.ttf",
+      weight: "800",
+      style: "normal",
+    },
   ],
-  variable: "--font-el-messiri",
   display: "swap",
-})
-
-const CairoFont = Cairo({
-  weight: ["300", "400", "500", "600", "700", "800"],
-  display: "swap",
-  subsets: ["arabic"],
   variable: "--font-cairo",
 });
 
-const PublicSans = Public_Sans({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
+const PublicSans = localFont({
+  src: [
+    {
+      path: "../../fonts/PublicSans-Light.ttf",
+      weight: "300",
+      style: "normal",
+    },
+    {
+      path: "../../fonts/PublicSans-Regular.ttf",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "../../fonts/PublicSans-Medium.ttf",
+      weight: "500",
+      style: "normal",
+    },
+    {
+      path: "../../fonts/PublicSans-SemiBold.ttf",
+      weight: "600",
+      style: "normal",
+    },
+    {
+      path: "../../fonts/PublicSans-Bold.ttf",
+      weight: "700",
+      style: "normal",
+    },
+    {
+      path: "../../fonts/PublicSans-ExtraBold.ttf",
+      weight: "800",
+      style: "normal",
+    },
+  ],
   variable: "--en-font-family",
   display: "swap",
 });
